@@ -1,3 +1,3 @@
 Operations Procedures:
 
-* Wiki Migration
+* [Wiki Migration](https://github.com/openstreetmap/operations/wiki/Wiki-Migration)
