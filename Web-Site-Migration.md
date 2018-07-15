@@ -5,7 +5,6 @@
 # On the day
 
 * Switch site to read only mode using new master
-  * Includes move of gpx-import role
 * Update DNS to point at new site
 * Stop chef and gpx-import on old server
 * Do final rsync of `/store/rails`
