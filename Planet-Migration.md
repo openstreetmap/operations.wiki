@@ -11,8 +11,9 @@
 * Do final rsync of `/store/planet`
 * Switch DNS for `planet` and `backup` to new server
 * Do rsync of `/var/lib/replication`
-* Disable replication for old server in chef
-* Enable replication for new server in chef
-* Move `planetdump` role to new server in chef
+* Upate chef
+  * Disable replication for old server
+  * Enable replication for new server
+  * Move `planetdump` role to new server
 * Run chef on new server
 * Run chef on old server
