@@ -42,5 +42,5 @@ IEC power cables
 ### On top of boxes
 - 2x 750W HP supply in tray
 - Fujitsu CA06731-B100
-- 1 HP 146GB 10K SAS drive in tray
+- 1x HP 146GB 10K SAS SFF drive in tray
 - APS PSU Serial DB9 to RJ12
