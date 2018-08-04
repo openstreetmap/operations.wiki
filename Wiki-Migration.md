@@ -2,14 +2,14 @@
 
 * Add `wiki` role to target machine
 * Do initial rsync of `/srv/wiki.openstreetmap.org` [can repeat as needed]
-* Step chef on target machine
+* Stop chef on target machine
 * Remove `/etc/cron.d/mediawiki-wiki_openstreetmap_org` on target machine
 * Remove `/etc/cron.daily/mediawiki-wiki_openstreetmap_org-backup` on target machine
 
 # On the day
 
 * Stop apache on target machine
-* Step chef on source machine
+* Stop chef on source machine
 * Set `$wgReadOnly` in `LocalSettings.php` on source machine
 * Remove `/etc/cron.d/mediawiki-wiki_openstreetmap_org` on source machine
 * Remove `/etc/cron.daily/mediawiki-wiki_openstreetmap_org-backup` on source machine
