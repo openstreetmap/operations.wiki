@@ -33,4 +33,20 @@ See [AM6-Inventory](AM6-Inventory) for what's on the shelf.
 <tr><th>19</th><td colspan="2">thorn-02</td>
 <tr><th>18</th><td colspan="2">thorn-01</td>
 <tr><th>17</th><td colspan="2">ouroboros</td>
+<tr><th>16</th><td colspan="2">dulcy</td>
+<tr><th>15</th><td colspan="2" rowspan="2">DL180</td>
+<tr><th>14</th></tr>
+<tr><th>13</th><td colspan="2" rowspan="2">MSA60</td>
+<tr><th>12</th></tr>
+<tr><th>11</th><td colspan="2" rowspan="3">orm</td>
+<tr><th>10</th></tr>
+<tr><th>9</th></tr>
+<tr><th>8</th><td colspan="2" rowspan="4">ramoth</td>
+<tr><th>7</th></tr>
+<tr><th>6</th></tr>
+<tr><th>5</th></tr>
+<tr><th>4</th><td colspan="2" rowspan="2">karm</td>
+<tr><th>3</th></tr>
+<tr><th>2</th><td colspan="2" rowspan="2">ironbelly</td>
+<tr><th>1</th></tr>
 </table>
