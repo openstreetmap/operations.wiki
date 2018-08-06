@@ -26,7 +26,7 @@ See [AM6-Inventory](AM6-Inventory) for what's on the shelf.
 <tr><th>26</th><td>Blank</td><td>Empty</td><td colspan="2">N/A</td></tr>
 <tr><th>25</th><td>Blank</td><td>Switch 1</td><td>Optical to PP:1625:1131589 port 1</td><td>A7</td></tr>
 <tr><th>24</th><td>Blank</td><td>Switch 2</td><td>None</td><td>B7</td></tr>
-<tr><th>23</th><td colspan="2">spike-03</td><td>🖧1:1-9 🖧2:2-9 OOB:2-42</td><td>🔌1:A9 🔌2:B9 </tr>
+<tr><th>23</th><td colspan="2">spike-03</td><td>🖧<sub>1</sub>:1-9 🖧<sub>2</sub>:2-9 OOB:2-42</td><td>🔌<sub>1</sub>:A9 🔌<sub>2</sub>:B9 </tr>
 <tr><th>22</th><td colspan="2">spike-02</td>
 <tr><th>21</th><td colspan="2">spike-01</td>
 <tr><th>20</th><td colspan="2">thorn-03</td>
