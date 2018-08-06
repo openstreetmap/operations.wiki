@@ -26,4 +26,11 @@ See [AM6-Inventory](AM6-Inventory) for what's on the shelf.
 <tr><th>26</th><td>Blank</td><td>Empty</td>
 <tr><th>25</th><td>Blank</td><td>Switch 1</td>
 <tr><th>24</th><td>Blank</td><td>Switch 2</td>
+<tr><th>23</th><td colspan="2">spike-03</td>
+<tr><th>22</th><td colspan="2">spike-02</td>
+<tr><th>21</th><td colspan="2">spike-01</td>
+<tr><th>20</th><td colspan="2">thorn-03</td>
+<tr><th>19</th><td colspan="2">thorn-02</td>
+<tr><th>18</th><td colspan="2">thorn-01</td>
+<tr><th>17</th><td colspan="2">ouroboros</td>
 </table>
