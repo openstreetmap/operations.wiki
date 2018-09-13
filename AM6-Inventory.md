@@ -32,9 +32,7 @@ IEC power cables
 - Black velcro cable ties
 
 ### Box 4
-- 12x disk trays made from stamped steel
-- 11x 3.5" HP disk trays
-- 1x broken 3.5" HP disk tray
+- 12x 3.5" HP disk trays with disk trays.
 - 1x HP Flash Backed Write Cache for P410/DL360 G7/G7, PN 571436-002
 - 1x HP Smart Array P411 controller for MSA60 PN 575227-B21 with FBWC PN 570502-002
 - 4x HP DL360 G6/G7 fans
