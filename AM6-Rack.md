@@ -57,5 +57,5 @@ See [AM6-Inventory](AM6-Inventory) for what's on the shelf.
 
 ## Errata
 _These are mistakes in labeling on-site_
-- Orb's OOB Ethernet cable is mislabeled as 1-20 and should be 2-48. **Double-check this before relabeling**
+- Orm's OOB Ethernet cable is mislabeled as 1-20 and should be 2-48. **Double-check this before relabeling**
 - ironbelly is missing a "1-48" label on it's OOB Ethernet
