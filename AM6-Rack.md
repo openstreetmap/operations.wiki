@@ -23,7 +23,7 @@ See [AM6-Inventory](AM6-Inventory) for what's on the shelf.
 <tr><th>29</th><td>Blank</td><td>Empty</td><td colspan="2">N/A</td></tr>
 <tr><th>28</th><td>Blank</td><td>Empty</td><td colspan="2">N/A</td></tr>
 <tr><th>27</th><td>Blank</td><td>Empty</td><td colspan="2">N/A</td></tr>
-<tr><th>26</th><td>Blank</td><td>Empty</td><td colspan="2">N/A</td></tr>
+<tr><th>26</th><td>Blank</td><td>Cisco RPS2300</td><td>N/A</td><td>pwr_1:A6<br/>pwr_2:B6</td></tr>
 <tr><th>25</th><td>Blank</td><td>Switch 1</td><td>Optical to PP:1625:1131589 port 1<br/>direct attach to SW2</td><td>A7</td></tr>
 <tr><th>24</th><td>Blank</td><td>Switch 2</td><td>Direct attach to SW1</td><td>B7</td></tr>
 <tr><th>23</th><td colspan="2">spike-03</td><td>net_1:1-9<br/>net_2:2-9<br/>OOB:2-42</td><td>460W Platinum pwr_1:A9<br/>460W Platinum pwr_2:B9</tr>
