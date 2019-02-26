@@ -7,7 +7,7 @@ Entries with a * have an online quote tool.
 * [Bargin Hardware](https://www.bargainhardware.co.uk/)*
 * [Intelligent Servers](http://www.intelligentservers.co.uk)*
 * [The ICC Group](https://icc4it.co.uk/refurbished-hp-servers/)
-* Sentral Systems](http://www.sentralsystems.com/)
+* [Sentral Systems](http://www.sentralsystems.com/)
 
 ### New Supermicro
 * [RackServers](https://www.rackservers.com/)*
