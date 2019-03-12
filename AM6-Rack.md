@@ -17,10 +17,10 @@ See [AM6-Inventory](AM6-Inventory) for what's on the shelf.
 <tr><th>35</th><td>Blank</td>
 <tr><th>34</th><td>Blank</td>
 <tr><th>33</th><td colspan="2">Shelf</td><td colspan="2">N/A</td></tr>
-<tr><th>32</th><td>Blank</td><td>Empty</td><td colspan="2">N/A</td></tr>
-<tr><th>31</th><td>Blank</td><td>Empty</td><td colspan="2">N/A</td></tr>
-<tr><th>30</th><td>Blank</td><td>Empty</td><td colspan="2">N/A</td></tr>
-<tr><th>29</th><td>Blank</td><td>Empty</td><td colspan="2">N/A</td></tr>
+<tr><th>32</th><td>Blank</td><td colspan="3">Reserved for HP DL360 Gen9</td></tr>
+<tr><th>31</th><td>Blank</td><td colspan="3">Reserved for HP DL360 Gen9</td></tr>
+<tr><th>30</th><td>Blank</td><td colspan="3">Reserved for HP DL360 Gen9</td></tr>
+<tr><th>29</th><td>Blank</td><td colspan="3">Reserved for HP DL360 Gen9</td></tr>
 <tr><th>28</th><td>Blank</td><td>Empty</td><td colspan="2">N/A</td></tr>
 <tr><th>27</th><td>Blank</td><td>Empty</td><td colspan="2">N/A</td></tr>
 <tr><th>26</th><td>Blank</td><td>Cisco RPS2300</td><td>N/A</td><td>pwr_1:A6<br/>pwr_2:B6</td></tr>
