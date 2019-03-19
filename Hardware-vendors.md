@@ -23,3 +23,7 @@ Entries with a * have an online quote tool.
 ## USA
 ### Used HP machines
 * [Orange Computers](https://www.orangecomputers.com/node/?command=showhpbrand&comp=HP&brand=1U)
+
+### New
+* [iXsystems](https://www.ixsystems.com/ix-server-family/rackmount-servers/)
+* [Silicon Mechanics](https://www.siliconmechanics.com/)
