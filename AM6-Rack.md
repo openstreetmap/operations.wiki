@@ -17,7 +17,7 @@ See [AM6-Inventory](AM6-Inventory) for what's on the shelf.
 <tr><th>35</th><td>Blank</td>
 <tr><th>34</th><td>Blank</td>
 <tr><th>33</th><td colspan="2">Shelf</td><td colspan="2">N/A</td></tr>
-<tr><th>32</th><td>Blank</td><td>HP DL360 Gen9</td>net_1:1-1<br/>net_2:2-1<br/>OOB:1-39<td></td></tr>
+<tr><th>32</th><td>Blank</td><td>HP DL360 Gen9</td><td>net_1:1-1<br/>net_2:2-1<br/>OOB:1-39</td><td></td></tr>
 <tr><th>31</th><td>Blank</td><td>HP DL360 Gen9</td></tr>
 <tr><th>30</th><td>Blank</td><td>HP DL360 Gen9</td></tr>
 <tr><th>29</th><td>Blank</td><td>HP DL360 Gen9</td></tr>
