@@ -17,10 +17,10 @@ See [AM6-Inventory](AM6-Inventory) for what's on the shelf.
 <tr><th>35</th><td>Blank</td>
 <tr><th>34</th><td>Blank</td>
 <tr><th>33</th><td colspan="2">Shelf</td><td colspan="2">N/A</td></tr>
-<tr><th>32</th><td>Blank</td><td>HP DL360 Gen9</td><td>net_1:1-1 (cable U32-001)<br/>net_2:2-1 (cable U32-002)<br/>OOB:1-39 (cable U32-003)</td><td>pwr_1:A1<br/>pwr_2:B1</td></tr>
-<tr><th>31</th><td>Blank</td><td>HP DL360 Gen9</td></tr>
-<tr><th>30</th><td>Blank</td><td>HP DL360 Gen9</td></tr>
-<tr><th>29</th><td>Blank</td><td>HP DL360 Gen9</td></tr>
+<tr><th>32</th><td colspan="2">tabaluga</td><td>net_1:1-1 (cable U32-001)<br/>net_2:2-1 (cable U32-002)<br/>OOB:1-39 (cable U32-003)</td><td>pwr_1:A1<br/>pwr_2:B1</td></tr>
+<tr><th>31</th><td colspan="2">spike-06</td><td>net_1:1-3 (cable U31-001)<br/>net_2:2-3 (cable U31-002)<br/>OOB:? (cable U31-003)</td><td>pwr_1:?<br/>pwr_2:?</td></tr>
+<tr><th>30</th><td colspan="2">spike-07</td><td>net_1:1-2 (cable U30-001)<br/>net_2:2-2 (cable U30-002)<br/>OOB:? (cable U30-003)</td><td>pwr_1:?<br/>pwr_2:?</td></tr>
+<tr><th>29</th><td colspan="2">spike-08</td><td>net_1:1-4 (cable U29-001)<br/>net_2:2-4 (cable U29-002)<br/>OOB:? (cable U29-003)</td><td>pwr_1:?<br/>pwr_2:?</td></tr>
 <tr><th>28</th><td>Blank</td><td>Empty</td><td colspan="2">N/A</td></tr>
 <tr><th>27</th><td>Blank</td><td>Empty</td><td colspan="2">N/A</td></tr>
 <tr><th>26</th><td>Blank</td><td>Cisco RPS2300</td><td>N/A</td><td>pwr_1:A6<br/>pwr_2:B6</td></tr>
