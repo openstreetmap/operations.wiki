@@ -4,7 +4,7 @@
 * Ensure postgresql is allowing enough connections
 * Load planet with `sudo -u tile osm2pgsql --slim --database=gis --cache=50000 --flat-nodes=/store/database/nodes --number-processes=N --multi-geometry --hstore --style=/srv/tile.openstreetmap.org/styles/default/openstreetmap-carto.style --tag-transform-script=/srv/tile.openstreetmap.org/styles/default/openstreetmap-carto.lua planet-latest.osm.pbf`
 * Create additional indexes using `/srv/tile.openstreetmap.org/styles/default/indexes.sql`
-* Initialise replication - place sequence.txt from before planet in `/var/lib/replicate` and start the replicate service
+* Initialise replication - place `sequence.txt` from before planet in `/var/lib/replicate` and start the replicate service
 * Start renderd
 * Render low zoom tiles with `render_list --all --force --tile-dir=/srv/tile.openstreetmap.org/tiles --socket=/var/run/renderd/renderd.sock --num-threads=N --max-load=70 --min-zoom=0 --max-zoom=10`
 * Start apache2 and chef-client
