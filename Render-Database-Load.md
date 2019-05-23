@@ -6,4 +6,5 @@
 * Create additional indexes using `/srv/tile.openstreetmap.org/styles/default/indexes.sql
 * Initialise replication - place sequence.txt from before planet in `/var/lib/replicate` and start the replicate service
 * Start renderd
-* Render low zoom tiles with `render_list --all --force --tile-dir=/srv/tile.openstreetmap.org/tiles --socket=/var/run/renderd/renderd.sock --num-threads=14 --max-load=70 --min-zoom=0 --max-zoom=10`
+* Render low zoom tiles with `render_list --all --force --tile-dir=/srv/tile.openstreetmap.org/tiles --socket=/var/run/renderd/renderd.sock --num-threads=N --max-load=70 --min-zoom=0 --max-zoom=10`
+* Start apache2 and chef-client
