@@ -2,7 +2,8 @@ Get ready:
 
 * Choose hostname
 * Create role in chef repository as `roles/<hostname>.rb`, e.g. `roles/nepomuk.rb`
-  * If necessary, create the hosting provider as `roles/<hoster>.rb`, e.g. `roles/ovh.rb`
+  * If necessary, create the hosting provider as `roles/<hoster>.rb`, e.g. `roles/gandi.rb`.
+	Just use 'osm' as the zone - some of the older nodes do have a provider specific zone, but this is now only for big sites with lots of machines
   * If necessary, create the hosting country as `roles/<tld>.rb`, e.g. `roles/fr.rb`
 
 On the chef server:
