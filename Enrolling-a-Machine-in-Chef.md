@@ -15,7 +15,7 @@ On the chef server:
 On the new machine:
 
 * Check [chef client version](https://github.com/openstreetmap/chef/blob/master/cookbooks/chef/attributes/default.rb)
-* Download [chef client](https://downloads.chef.io/chef)
+* Download [chef client](https://downloads.chef.io/chef#ubuntu)
 * Install chef client with `dpkg`
 * Create `/etc/chef` directory
 * Create `/etc/chef/client.pem` containing private key from the server
