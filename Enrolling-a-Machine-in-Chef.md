@@ -15,7 +15,7 @@ On the chef server:
 On the new machine:
 
 * Check [chef client version](https://github.com/openstreetmap/chef/blob/master/cookbooks/chef/attributes/default.rb)
-* Download [chef client](https://downloads.chef.io/chef#ubuntu), adjusting the url to match the right version
+* Download [chef client](https://downloads.chef.io/chef#ubuntu), adjusting the url to match the right version. For example, for 14.14.29 on Ubuntu 18.04, you want https://packages.chef.io/files/stable/chef/14.14.29/ubuntu/18.04/chef_14.14.29-1_amd64.deb
 * Install chef client with `dpkg`
 * Create `/etc/chef` directory
 * Create `/etc/chef/client.pem` containing private key from the server
