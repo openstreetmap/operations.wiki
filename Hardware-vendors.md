@@ -20,6 +20,10 @@ Entries with a * have an online quote tool.
 ### Rack Hardware
 * [Rack Solutions](https://www.racksolutions.co.uk/)
 
+## EU
+### New Supermicro
+* [Nextron](https://nextron.dk/)
+
 ## USA
 ### Used HP machines
 * [Orange Computers](https://www.orangecomputers.com/node/?command=showhpbrand&comp=HP&brand=1U)
