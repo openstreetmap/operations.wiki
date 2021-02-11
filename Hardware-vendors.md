@@ -21,6 +21,9 @@ Entries with a * have an online quote tool.
 * [Rack Solutions](https://www.racksolutions.co.uk/)
 
 ## EU
+### Used HP machines
+* [Servermind](https://www.servermind.de/en/)
+
 ### New Supermicro
 * [Nextron](https://nextron.dk/)
 
