@@ -26,6 +26,7 @@ Entries with a * have an online quote tool.
 
 ### New Supermicro
 * [Nextron](https://nextron.dk/)
+* https://www.serverdirect.nl/en
 
 ## USA
 ### Used HP machines
