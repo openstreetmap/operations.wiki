@@ -23,6 +23,7 @@ Entries with a * have an online quote tool.
 ## EU
 ### Used HP machines
 * [Servermind](https://www.servermind.de/en/)
+* [serverschmiede](https://www.serverschmiede.com/)
 
 ### New Supermicro
 * [Nextron](https://nextron.dk/)
