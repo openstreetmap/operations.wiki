@@ -34,7 +34,7 @@ See [AM6-Inventory](AM6-Inventory) for what's on the shelf.
 <tr><th>18</th><td colspan="2">thorn-01</td><td>net_1:1-14<br/>net_2:2-14<br/>OOB:1-44</td><td>460W pwr_1:A12<br/>460W pwr_2:B12</tr>
 <tr><th>17</th><td colspan="2">ouroboros</td><td>net_1:1-15<br/>net_2:2-15<br/>OOB:2-45</td><td>460W Platinum pwr_1:A15<br/>460W Platinum pwr_2:B15</tr>
 <tr><th>16</th><td colspan="2">dulcy</td><td>net_1:1-17<br/>net_2:2-17<br/>OOB:1-45</td><td>1000W PWS-1K02A-1R pwr_1:A17<br/>1000W PWS-1K02A-1R pwr_2:B17</tr>
-<tr><th>15</th><td colspan="2" rowspan="2">snap-01</td><td rowspan="2">net_1:1-18<br/>net_2:2-18<br/>OOB:2-46</td><td rowspan="2">___W pwr_1:A18<br/>___W pwr_2:B18</tr>
+<tr><th>15</th><td colspan="2" rowspan="2">snap-01</td><td rowspan="2">net_1:1-18<br/>net_2:2-18<br/>OOB:2-46</td><td rowspan="2">1600W pwr_1:A18<br/>1600W pwr_2:B18</tr>
 <tr><th>14</th></tr>
 <tr><th>13</th><td colspan="2" rowspan="2">MSA60</td><td rowspan="2">net_1:1-19 (unattached)<br/>net_2:2-19 (unattached)<br/>OOB:2-47 (unattached)</td><td rowspan="2">pwr_1:A19<br/>pwr_2:B19</tr>
 <tr><th>12</th></tr>
