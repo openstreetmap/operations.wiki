@@ -17,7 +17,7 @@ See [DB4-Inventory](AM6-Inventory) for what's on the shelf.
 <tr><th>35</th><td>Blank</td>
 <tr><th>34</th><td>Blank</td>
 <tr><th>33</th><td colspan="2">Shelf (to install)</td><td colspan="2">N/A</td></tr>
-<tr><th>32</th><td>Blank</td><td rowspan="25">Empty</td><td colspan="2" rowspan="25">N/A</td>
+<tr><th>32</th><td>Blank</td><td rowspan="24">Empty</td><td colspan="2" rowspan="24">N/A</td>
 <tr><th>31</th><td>Blank</td></tr>
 <tr><th>30</th><td>Blank</td></tr>
 <tr><th>29</th><td>Blank</td></tr>
