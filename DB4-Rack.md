@@ -1,4 +1,4 @@
-See [DB4-Inventory](AM6-Inventory) for what's on the shelf.
+See [DB4-Inventory](DB4-Inventory) for what's on the shelf.
 
 <table>
 <tr><th>Rack number</th><th>Front</th><th>Back</th><th>Network</th><th>Power</th></tr>
