@@ -48,7 +48,7 @@ See [DB4-Inventory](DB4-Inventory) for what's on the shelf.
 <tr><th>4</th><td colspan="2">spike-03 HP DL360 Gen9</td><td>net_1:<br/>net_2<br/>OOB:</td><td>500W Platinum pwr_1:<br/>500W Platinum pwr_2:</td></tr>
 <tr><th>3</th><td colspan="2">spike-02 HP DL360 Gen9</td><td>net_1:<br/>net_2<br/>OOB:</td><td>500W Platinum pwr_1:<br/>500W Platinum pwr_2:</td></tr>
 <tr><th>2</th><td colspan="2">spike-01 HP DL360 Gen9</td><td>net_1:<br/>net_2<br/>OOB:</td><td>500W Platinum pwr_1:<br/>500W Platinum pwr_2:</td></tr>
-<tr><th>1</th><td colspan="2">Fafnir HP DL360 Gen9</td><td>net_1:<br/>net_2<br/>OOB:</td><td>500W Platinum pwr_1:<br/>500W Platinum pwr_2:</td></tr>
+<tr><th>1</th><td colspan="2">Fafnir HP DL360 Gen9<br />Serial: MXQ51402W3</td><td>net_1:<br/>net_2<br/>OOB:</td><td>500W Platinum pwr_1:<br/>500W Platinum pwr_2:</td></tr>
 </table>
 
 APC1 (left) - Zero U
