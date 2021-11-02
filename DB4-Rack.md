@@ -42,12 +42,12 @@ See [DB4-Inventory](DB4-Inventory) for what's on the shelf.
 <tr><th>10</th><td colspan="2">jakelong HP DL360e Gen8</td><td>net_1:<br/>net_2<br/>OOB:</td><td>460W Platinum pwr_1:<br/>460W Platinum pwr_2:</td></tr>
 <tr><th>9</th><td colspan="2">gorwen HP DL360e Gen8</td><td>net_1:<br/>net_2<br/>OOB:</td><td>460W Platinum pwr_1:<br/>460W Platinum pwr_2:</td></tr>
 <tr><th>8</th><td colspan="2">culebre - Render server</td><td>net_1:<br/>net_2<br/>OOB:</td><td>1200W Titanium pwr_1:<br/>1200W Titanium pwr_2:</td></tr>
-<tr><th>7</th><td colspan="2">naga HP DL360 Gen9</td><td>net_1:<br/>net_2<br/>OOB:</td><td>500W Platinum pwr_1:<br/>500W Platinum pwr_2:</td></tr>
-<tr><th>6</th><td colspan="2">konqi HP DL360 Gen9</td><td>net_1:<br/>net_2<br/>OOB:</td><td>500W Platinum pwr_1:<br/>500W Platinum pwr_2:</td></tr>
-<tr><th>5</th><td colspan="2">idris HP DL360 Gen9</td><td>net_1:<br/>net_2<br/>OOB:</td><td>500W Platinum pwr_1:<br/>500W Platinum pwr_2:</td></tr>
-<tr><th>4</th><td colspan="2">spike-03 HP DL360 Gen9</td><td>net_1:<br/>net_2<br/>OOB:</td><td>500W Platinum pwr_1:<br/>500W Platinum pwr_2:</td></tr>
-<tr><th>3</th><td colspan="2">spike-02 HP DL360 Gen9</td><td>net_1:<br/>net_2<br/>OOB:</td><td>500W Platinum pwr_1:<br/>500W Platinum pwr_2:</td></tr>
-<tr><th>2</th><td colspan="2">spike-01 HP DL360 Gen9</td><td>net_1:<br/>net_2<br/>OOB:</td><td>500W Platinum pwr_1:<br/>500W Platinum pwr_2:</td></tr>
+<tr><th>7</th><td colspan="2">naga HP DL360 Gen9<br />Serial: MXQ60102DG</td><td>net_1:<br/>net_2<br/>OOB:</td><td>500W Platinum pwr_1:<br/>500W Platinum pwr_2:</td></tr>
+<tr><th>6</th><td colspan="2">konqi HP DL360 Gen9<br />Serial: MXQ52808WF</td><td>net_1:<br/>net_2<br/>OOB:</td><td>500W Platinum pwr_1:<br/>500W Platinum pwr_2:</td></tr>
+<tr><th>5</th><td colspan="2">idris HP DL360 Gen9<br />Serial: MXQ60100KK</td><td>net_1:<br/>net_2<br/>OOB:</td><td>500W Platinum pwr_1:<br/>500W Platinum pwr_2:</td></tr>
+<tr><th>4</th><td colspan="2">spike-03 HP DL360 Gen9<br />Serial: MXQ509047R</td><td>net_1:<br/>net_2<br/>OOB:</td><td>500W Platinum pwr_1:<br/>500W Platinum pwr_2:</td></tr>
+<tr><th>3</th><td colspan="2">spike-02 HP DL360 Gen9<br />Serial: MXQ51403VV</td><td>net_1:<br/>net_2<br/>OOB:</td><td>500W Platinum pwr_1:<br/>500W Platinum pwr_2:</td></tr>
+<tr><th>2</th><td colspan="2">spike-01 HP DL360 Gen9<br />Serial: MXQ53907GQ</td><td>net_1:<br/>net_2<br/>OOB:</td><td>500W Platinum pwr_1:<br/>500W Platinum pwr_2:</td></tr>
 <tr><th>1</th><td colspan="2">Fafnir HP DL360 Gen9<br />Serial: MXQ51402W3</td><td>net_1:<br/>net_2<br/>OOB:</td><td>500W Platinum pwr_1:<br/>500W Platinum pwr_2:</td></tr>
 </table>
 
