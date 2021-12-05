@@ -16,9 +16,9 @@ See [DB4-Inventory](DB4-Inventory) for what's on the shelf.
 <tr><th>36</th><td>Blank</td>
 <tr><th>35</th><td>Blank</td>
 <tr><th>34</th><td>Blank</td><td colspan="3">Shelf (Sliding)</td></tr>
-<tr><th>33</th><td>Blank</td><td rowspan="18">Empty</td><td colspan="2" rowspan="18">N/A</td></tr>
-<tr><th>32</th><td>Blank</td></tr>
-<tr><th>31</th><td>Blank</td></tr>
+<tr><th>33</th><td colspan="2">Supermicro TBC</td><td></td><td></td></tr>
+<tr><th>32</th><td colspan="2">Supermicro TBC</td><td></td><td></td></tr>
+<tr><th>31</th><td>Blank</td><td rowspan="16">Empty</td><td colspan="2" rowspan="18">N/A</td></tr>
 <tr><th>30</th><td>Blank</td></tr>
 <tr><th>29</th><td>Blank</td></tr>
 <tr><th>28</th><td>Blank</td></tr>
