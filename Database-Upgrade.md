@@ -1,7 +1,7 @@
 * Take site offline
 * Stop chef on all database servers
 * Let osmdbt on master capture logs for most recent changes
-* Stop osmdbt on master
+* Disable osmdbt replication on planet server with `osmdbt-disable-replication -c /etc/replication/osmdbt-config.yaml`
 * Stop postgres on master
 * Stop postgres on slaves
 * Ugrade master
@@ -19,4 +19,5 @@
 * Start postgres on master and check postgres is up and working
 * Run chef on slaves, wait for run to complete and check postgres is up and working
 * Drop old cluster `sudo pg_dropcluster <old-version> main` on each machine
+* Enable osmdbt replication on planet server with `osmdbt-enable-replication -c /etc/replication/osmdbt-config.yaml`
 * Bring site online
