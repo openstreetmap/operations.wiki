@@ -10,10 +10,10 @@
 * Stop postgres on master
 * Sync tablespaces to slaves
   * `cd /var/lib/postgresql`
-  * `sudo rsync --verbose --archive --delete --hard-links --size-only --no-inc-recursive --keep-dirlinks <old-version> <new-version> root@slave:/var/lib/postgresql`
-  * `cd /store/arrays/nvme`
-  * `sudo rsync --verbose --archive --delete --hard-links --size-only --no-inc-recursive --keep-dirlinks postgresql-openstreetmap root@slave:/store/arrays/fast`
-  * `sudo rsync --verbose --archive --delete --hard-links --size-only --no-inc-recursive --keep-dirlinks postgresql-ssd root@slave:/store/arrays/ssd`
+  * `sudo rsync --verbose --archive --delete --hard-links --size-only --no-inc-recursive --no-inc-recursive --keep-dirlinks <old-version> <new-version> root@slave:/var/lib/postgresql`
+  * `cd /store/postgresql`
+  * `sudo rsync --verbose --archive --delete --hard-links --size-only --no-inc-recursive --no-inc-recursive --keep-dirlinks openstreetmap root@slave:/store/postgresql`
+  * `sudo rsync --verbose --archive --delete --hard-links --size-only --no-inc-recursive --no-inc-recursive --keep-dirlinks ssd root@slave:/store/postgresql`
 * Start postgres on master and check postgres is up and working
 * Run chef on slaves, wait for run to complete and check postgres is up and working
 * Drop old cluster `sudo pg_dropcluster <old-version> main` on each machine
