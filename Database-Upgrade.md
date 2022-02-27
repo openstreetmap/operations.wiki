@@ -1,5 +1,7 @@
 * Take site offline
 * Stop chef on all database servers
+* Let osmdbt on master capture logs for most recent changes
+* Stop osmdbt on master
 * Stop postgres on master
 * Stop postgres on slaves
 * Ugrade master
