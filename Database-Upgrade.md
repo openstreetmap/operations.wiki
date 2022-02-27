@@ -11,7 +11,7 @@
 * Sync tablespaces to slaves
   * `cd /var/lib/postgresql`
   * `sudo rsync --verbose --archive --delete --hard-links --size-only --no-inc-recursive --keep-dirlinks <old-version> <new-version> root@slave:/var/lib/postgresql`
-  * `/store/arrays/nvme`
+  * `cd /store/arrays/nvme`
   * `sudo rsync --verbose --archive --delete --hard-links --size-only --no-inc-recursive --keep-dirlinks postgresql-openstreetmap root@slave:/store/arrays/fast`
   * `sudo rsync --verbose --archive --delete --hard-links --size-only --no-inc-recursive --keep-dirlinks postgresql-ssd root@slave:/store/arrays/ssd`
 * Start postgres on master and check postgres is up and working
