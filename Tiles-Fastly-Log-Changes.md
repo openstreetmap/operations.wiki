@@ -3,12 +3,67 @@ Some logging changes might be backwards-incompatible. This is how to transition 
 ## Set up new fastly logging endpoint
 
 1. Create a logging endpoint that has the same settings as the previous one
-2. Adjust the path to increment the version number (e.g. /tile/**v16**/year=%Y/month=%m/day=%d/hour=%H/)
+2. Adjust the path to increment the version number (e.g. /tile/**v18**/year=%Y/month=%m/day=%d/hour=%H/)
 3. Make the necessary changes to the logging settings
 4. Save
 
 ## Create a new Athena table
 1. Create a new table
+```sql
+CREATE EXTERNAL TABLE fastly_logs_v18 (
+  `time` string, 
+  `ip` string, 
+  `request` string, 
+  `host` string, 
+  `referer` string, 
+  `useragent` string, 
+  `secchua` string, 
+  `requestedwith` string,
+  `accept` string, 
+  `acceptlang` string, 
+  `asn` bigint, 
+  `country` string, 
+  `datacenter` string, 
+  `region` string, 
+  `status` smallint, 
+  `size` string, 
+  `duration` int, 
+  `cachehit` string, 
+  `tls` string, 
+  `render` string)
+PARTITIONED BY ( 
+  `year` int, 
+  `month` int, 
+  `day` int, 
+  `hour` int)
+ROW FORMAT SERDE 
+  'org.apache.hadoop.hive.serde2.OpenCSVSerde' 
+WITH SERDEPROPERTIES ( 
+  'escapeChar'='\\', 
+  'quoteChar'='\"', 
+  'separatorChar'=',') 
+STORED AS INPUTFORMAT 
+  'org.apache.hadoop.mapred.TextInputFormat' 
+OUTPUTFORMAT 
+  'org.apache.hadoop.hive.ql.io.HiveIgnoreKeyTextOutputFormat'
+LOCATION
+  's3://openstreetmap-fastly-logs/tile/v18'
+TBLPROPERTIES (
+  'has_encrypted_data'='false', 
+  'projection.day.digits'='2', 
+  'projection.day.range'='1,31', 
+  'projection.day.type'='integer', 
+  'projection.enabled'='true', 
+  'projection.hour.digits'='2', 
+  'projection.hour.range'='0,23', 
+  'projection.hour.type'='integer', 
+  'projection.month.digits'='2', 
+  'projection.month.range'='1,12', 
+  'projection.month.type'='integer', 
+  'projection.year.range'='2021,2030', 
+  'projection.year.type'='integer')
+```
+
 2. Verify it works with and any changes are appropriate
 3. Wait at least one day so there is current data for a full day in the new tables
 
