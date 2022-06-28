@@ -35,5 +35,10 @@ IEC power cables
 - 4x HP DL360 G6/G7 fans
 
 ### On top of boxes
-- 1x 750W HP supply in tray
-- 1x HP 146GB 10K SAS SFF drive in tray
+- 1x 750W HP G6/G7 power supply
+- 1x HP 146GB 10K SAS SFF drive
+- 1x Supermicro PWS-1K02A-1R powersupply
+- 2x Cisco RPS 2300 Power Supply C3K-PWR-750WAC
+- 2x C20 to C13 cables
+
+
