@@ -9,15 +9,17 @@ The [building](https://www.openstreetmap.org/way/460515888) is at Duivendrechtse
 When first arriving, ask for an orientation from an engineer. They can show you how to get to the rack and where to unpack stuff.
 
 ### On-site resources
-In addition to any equipment we have, there are carts with a monitor and keyboard, ladders, and footstools in each data centre hall, and ear plugs by the elevator. Carts are available from staff. Power and network cables can be purchased if we run out.
+In addition to any equipment we have, there are crash carts with a monitor and keyboard, ladders, and footstools in each data centre hall, and ear plugs by the elevator. Carts are available from staff. Power and network cables can be purchased if we run out.
+
+Free Rack nuts, rack screws, rack washers and rack blanking plates are available outside the data halls.   
 
 ### Food and drinks
-Water and some vending machines are in the entrance area. For long visits, food can be ordered from [Sandwich Express](https://www.sandwich-express.nl), who regularly deliver there. Let security tell them the address and give directions. For more varity, thuisbezorgd.nl delivers to the area, but most delivery services will get lost trying to find the gates.
+Water, coffee and some vending machines are in the entrance area. For long visits, food can be ordered from [Sandwich Express](https://www.sandwich-express.nl), who regularly deliver there. Let security tell them the address and give directions. For more varity, Deliveroo and thuisbezorgd.nl delivers to the area, but most delivery services will get lost trying to find the gates. Before ordering let reception know you are going to order a food delivery.
 
 ### Leaving checklist
 1. all blanks are reinstalled;
 2. all cables are tidy, neat, labeled, and properly plugged in;
-3. the monitor is unplugged;
+3. the crash cart has been returned;
 4. any new equipment or cables are labeled;
 5. the front and back of the rack are closed and locked;
 6. the isles are clear and any garbage has been thrown out.
@@ -41,7 +43,7 @@ If smart hands are to be used, create a smart hands order and save it as a draft
 Label each machine front and back where it won't block airflow. Use 50mm labels when possibles.
 
 Use black for PDU A and white for PDU B. Label PDU end with machine name and machine end with PDU name and outlet number, e.g. `PDU-A 1`
-Use blue for Cat6a for eth0 to switch 1 and black for eth1 to switch 2. Grey for OOB to switch 1 or switch 2. Label switch end with machine name and machine end with switch number and port, e.g. `SW1 1`.
+Use blue for Cat6a for eth0 to switch 1 and black for eth1 to switch 2. Grey for OOB alternating between switch 1 or switch 2. Label switch end with machine name and machine end with switch number and port, e.g. `SW1 1`.
 
 For all other equipment, label both ends of every cable.
 

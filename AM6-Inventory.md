@@ -27,18 +27,13 @@ IEC power cables
 ### Box 3
 - Four sizes of nylon cable ties
 - Spare labels for unused switch ports
-- Rack nuts, rack screws, and washers. Over 50
 - Black duct tape
 - Black velcro cable ties
 
 ### Box 4
-- 12x 3.5" HP disk trays with disk trays.
-- 1x HP Flash Backed Write Cache for P410/DL360 G7/G7, PN 571436-002
-- 1x HP Smart Array P411 controller for MSA60 PN 575227-B21 with FBWC PN 570502-002
+- 1x HP Flash Backed Write Cache for P410/DL360 G6/G7, PN 571436-002
 - 4x HP DL360 G6/G7 fans
 
 ### On top of boxes
-- 2x 750W HP supply in tray
-- Fujitsu CA06731-B100
+- 1x 750W HP supply in tray
 - 1x HP 146GB 10K SAS SFF drive in tray
-- APC PSU Serial DB9 to RJ12
