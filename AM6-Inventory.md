@@ -26,7 +26,6 @@ IEC power cables
 
 ### Box 3
 - Four sizes of nylon cable ties
-- Spare labels for unused switch ports
 - Black duct tape
 - Black velcro cable ties
 
@@ -35,10 +34,9 @@ IEC power cables
 - 4x HP DL360 G6/G7 fans
 
 ### On top of boxes
-- 1x 750W HP G6/G7 power supply
+- 1x HP 460W Platinum G6/G7 Power Supply
 - 1x HP 146GB 10K SAS SFF drive
-- 1x Supermicro PWS-1K02A-1R powersupply
-- 2x Cisco RPS 2300 Power Supply C3K-PWR-750WAC
+- 1x Supermicro PWS-1K02A-1R 1000W Power Supply
+- 2x Cisco RPS 2300 750W Power Supply C3K-PWR-750WAC
 - 2x C20 to C13 cables
-
-
+- 2x [Juniper QFX-QSFP-DAC-1M compatible](https://www.fs.com/products/36195.html)
