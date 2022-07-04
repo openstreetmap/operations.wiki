@@ -18,9 +18,9 @@ See [DB4-Inventory](DB4-Inventory) for what's on the shelf.
 <tr><th>34</th><td>Blank</td><td colspan="3">Shelf (Sliding)</td></tr>
 <tr><th>33</th><td colspan="2">Supermicro TBC</td><td></td><td></td></tr>
 <tr><th>32</th><td colspan="2">Supermicro TBC</td><td></td><td></td></tr>
-<tr><th>31</th><td>Blank</td><td rowspan="16">Empty</td><td colspan="2" rowspan="18">N/A</td></tr>
-<tr><th>30</th><td>Blank</td></tr>
-<tr><th>29</th><td>Blank</td></tr>
+<tr><th>31</th><td>Blank</td></tr>
+<tr><th>30</th><td colspan="2">longma (Supermicro)</td><td></td><td>PWS-1K22A-1R / PWS-1K22A-1R</td></tr>
+<tr><th>29</th><td>Blank</td><td rowspan="14">Empty</td><td colspan="2" rowspan="18">N/A</td></tr>
 <tr><th>28</th><td>Blank</td></tr>
 <tr><th>27</th><td>Blank</td></tr>
 <tr><th>26</th><td>Blank</td></tr>
