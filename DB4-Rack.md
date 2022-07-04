@@ -41,7 +41,7 @@ See [DB4-Inventory](DB4-Inventory) for what's on the shelf.
 <tr><th>11</th><td>Blank</td><td>Empty</td><td colspan="2">N/A</td></tr>
 <tr><th>10</th><td colspan="2">jakelong HP DL360e Gen8</td><td>net_1:<br/>net_2<br/>OOB:</td><td>460W Platinum pwr_1: 656362-B21<br/>460W Platinum pwr_2: 656362-B21</td></tr>
 <tr><th>9</th><td colspan="2">gorwen HP DL360e Gen8</td><td>net_1:<br/>net_2<br/>OOB:</td><td>460W Platinum pwr_1: 656362-B21<br/>460W Platinum pwr_2: 656362-B21</td></tr>
-<tr><th>8</th><td colspan="2">culebre - Render server</td><td>net_1:<br/>net_2<br/>OOB:</td><td>1200W Titanium pwr_1:<br/>1200W Titanium pwr_2:</td></tr>
+<tr><th>8</th><td colspan="2">culebre - Render server</td><td>net_1:<br/>net_2<br/>OOB:</td><td>1200W Titanium pwr_1: PWS-1K22A-1R<br/>1200W Titanium pwr_2: PWS-1K22A-1R</td></tr>
 <tr><th>7</th><td colspan="2">naga HP DL360 Gen9<br />Serial: MXQ60102DG</td><td>net_1:<br/>net_2<br/>OOB:</td><td>500W Platinum pwr_1: 865408-B21<br/>500W Platinum pwr_2: 865408-B21</td></tr>
 <tr><th>6</th><td colspan="2">konqi HP DL360 Gen9<br />Serial: MXQ52808WF</td><td>net_1:<br/>net_2<br/>OOB:</td><td>500W Platinum pwr_1: 865408-B21<br/>500W Platinum pwr_2: 865408-B21</td></tr>
 <tr><th>5</th><td colspan="2">idris HP DL360 Gen9<br />Serial: MXQ60100KK</td><td>net_1:<br/>net_2<br/>OOB:</td><td>500W Platinum pwr_1: 865408-B21<br/>500W Platinum pwr_2: 865408-B21</td></tr>
