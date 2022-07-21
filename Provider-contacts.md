@@ -1,5 +1,3 @@
-# Provider contacts
-
 Like everyone else, we rely on third-parties for some services and connectivity. These are instructions on how to contact them.
 
 ## Datacenters
