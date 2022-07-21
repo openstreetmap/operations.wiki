@@ -37,5 +37,16 @@ Network for DB4
 ### Fastly
 CDN for the standard tile layer
 
+**Control panel:** https://manage.fastly.com/
+
+#### Support
+https://support.fastly.com/
+
+Support logins are distinct from control panel logins. 
+
+Create a ticket with Support, then in the bottom-right, "Trouble with service or account", "Contact Support". Provide Service ID and Customer ID from Control Panel. When the ticket is created, add operations email address as a CC.
+
+Creating a ticket from email does not allow priority to be set.
+
 ### Amazon Web Services
 Object store for the website and standard tile layer logs
