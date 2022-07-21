@@ -49,7 +49,6 @@
 15. Connect a laptop ethernet to a public vlan access port on Cisco SW1
 16. Configure the laptop ethernet with manual IP [TBD]
 17. From the laptop, `ping -A 8.8.8.8` - will beep if no response. If you're paranoid, you can use `ping -a` which beeps unless no response is received. !!!Keep ping running!!!
-18. Remove the trunk on port 24 on the Junipers
 
 ## In Amsterdam: danger zone
 
@@ -89,6 +88,7 @@
 24. Move the Juniper serial cables where we want them (OOB Raspberry?)
 25. Unrack and remove power, cross-connect and console cables:
     - Cisco switches (25 and 24)
+18. Remove the trunk on port 24 on the Junipers
 26. Take pictures of Juniper SW1 and SW2
 25. Update wiki. Include pictures.
 28. Post tweet celebrating the end of the maintenance.
