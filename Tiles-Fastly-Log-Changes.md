@@ -63,6 +63,45 @@ TBLPROPERTIES (
   'projection.year.range'='2021,2030', 
   'projection.year.type'='integer')
 ```
+Make a new aggregation table, if applicable
+```sql
+CREATE TABLE logs.fastly_success_logs_v1
+WITH (
+    external_location = 's3://openstreetmap-tile-aggregated-logs/fastly_success_logs/v1',
+    partitioned_by = ARRAY['year', 'month', 'day', 'hour']
+)
+AS
+SELECT
+    time,
+    ip,
+    CAST(regexp_extract(request, {regex}, 1) AS integer) AS z,
+    CAST(regexp_extract(request, {regex}, 2) AS integer) AS x,
+    CAST(regexp_extract(request, {regex}, 3) AS integer) AS y,
+    regexp_extract(request, ' HTTP/(.+?)$', 1) AS version,
+    host,
+    referer,
+    useragent,
+    secchua,
+    requestedwith,
+    accept,
+    acceptlang,
+    asn,
+    country,
+    datacenter,
+    region,
+    status,
+    CAST(NULLIF(size,'"-"') AS integer) AS size,
+    duration,
+    cachehit,
+    tls,
+    render,
+    year,
+    month,
+    day,
+    hour
+FROM logs.fastly_logs_v18
+WITH NO DATA;
+```
 
 2. Verify it works with and any changes are appropriate
 3. Wait at least one day so there is current data for a full day in the new tables
