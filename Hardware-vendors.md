@@ -3,6 +3,8 @@
 Entries with a * have an online quote tool.
 
 ## UK
+Any UK shipments to the EU must arrive with no customs owing. The datacenters do not act as importers.
+
 ### Used HP machines
 * [Bargin Hardware](https://www.bargainhardware.co.uk/)*
 * [Intelligent Servers](http://www.intelligentservers.co.uk)*
