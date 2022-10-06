@@ -44,7 +44,7 @@ See [AM6-Inventory](AM6-Inventory) for what's on the shelf.
 | 8         |                             |                         |                         |                        |                           |                          |                                   |
 | 7         |                             |                         |                         |                        |                           |                          |                                   |
 | 6         |                             |                         |                         |                        |                           |                          |                                   |
-| 5         |                             |                         |                         |                        |                           |                          |                                   |
+| 5         | faffy                       | SW1-21                  | SW2-21                  | SW2-20                 | A21: 800W  720479-B21     | B21: 800W 720479-B21     | 2 free NVMe bays, trays required  |
 | 4         | karm (2U)                   | SW1-22                  | SW2-22                  | SW1-47                 | A22: 1600W PWS-1K62A-1R   | B22: 1600W PWS-1K62A-1R  |                                   |
 | 3         | karm (2U)                   | -                       | -                       | -                      | -                         | -                        |                                   |
 | 2         | ironbelly (2U)              | SW1-23                  | SW2-23                  | SW1-48                 | A23: 920W PWS-920P-SQ     | B23: 920W PWS-920P-SQ    |                                   |
