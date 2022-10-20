@@ -37,7 +37,7 @@ See [AM6-Inventory](AM6-Inventory) for what's on the shelf.
 | 15        | snap-01 (2U)                | SW1-18                  | SW2-18                  | SW2-46                 | A18: 1600W PWS-1K62A-1R   | B18: 1600W PWS-1K62A-1R  |                                   |
 | 14        | snap-01 (2U)                | -                       | -                       | -                      | -                         | -                        |                                   |
 | 13        | *spike-08*                  | SW1-? (cable ?)         | SW2-? (cable ?)         | OOB:? (cable ?)        | A?: 500W 720478-B21       | B?: 500W 720478-B21      |                                   |
-| 12        | *spike-07*                  | SW1-? (cable ?)         | SW2-? (cable ?)         | OOB:? (cable ?)        | A?: 500W 720478-B21       | B?: 500W 720478-B21      |                                   |
+| 12        | *spike-07*                  | SW1-? (cable ?)         | SW2-? (cable ?)         | OOB:? (cable ?)        | A14: 500W 720478-B21       | B14: 500W 720478-B21      |                                   |
 | 11        | *spike-06*                  | SW1-? (cable ?)         | SW2-? (cable ?)         | OOB:? (cable ?)        | A?: 500W 720478-B21       | B?: 500W 720478-B21      |                                   |
 | 10        |                             |                         |                         |                        |                           |                          |                                   |
 | 9         |                             |                         |                         |                        |                           |                          |                                   |
