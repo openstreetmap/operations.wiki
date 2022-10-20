@@ -20,7 +20,7 @@ See [AM6-Inventory](AM6-Inventory) for what's on the shelf.
 | 32        | tabaluga                    | SW1-1 (cable U32-001)   | SW2-1 (cable U32-002)   | SW1-39 (cable U32-003) | A1: 500W 720478-B21       | B1: 500W 720478-B21      |                                   |
 | 31        | spike-06                    | SW1-3 (cable U31-001)   | SW2-3 (cable U31-002)   | OOB:? (cable U31-003)  | A2: 500W 720478-B21       | B2: 500W 720478-B21      |                                   |
 | 30        | spike-07                    | SW1-2 (cable U30-001)   | SW2-2 (cable U30-002)   | OOB:? (cable U30-003)  | A3: 500W 720478-B21       | B3: 500W 720478-B21      |                                   |
-| 29        | spike-08                    | SW1-4 (cable U29-001)   | SW2-4 (cable U29-002)   | OOB:? (cable U29-003)  | A4: 500W 720478-B21       | B4: 500W 720478-B21      |                                   |
+| 29        |                             |                         |                         |                        |                           |                          |                                   |
 | 28        | odin                        | SW1-28                  | SW2-28                  |                        | A5: 700W PWS-706P-1R      | B5 700W PWS-706P-1R      |                                   |
 | 27        | norbert                     | SW1-5                   | SW2-5                   |                        | A8: 1200W PWS-1K22A-1R    | B8: 1200W PWS-1K22A-1R   | Power uses C19/20 to C13/14 cable |
 | 26        | ~~Cisco RPS 2300~~          |                         |                         |                        | A6: 750W C3K-PWR-750WAC   | B6: 750W C3K-PWR-750WAC  | To be deracked                    |
@@ -28,8 +28,8 @@ See [AM6-Inventory](AM6-Inventory) for what's on the shelf.
 | 24        | ~~Switch 2~~                |                         | Direct attach to SW1 x2 |                        | Cabled to Cisco RPS 2300  | B7: ~100W Internal PSU   | To be deracked                    |
 | 23        | *Juniper SW1 (front)*       | Optical to Patch port 1 | Direct attach to SW2 x2 |                        | A?: 1100W PSU             | B?: 350W PSU             |                                   |
 | 22        | *Juniper SW2 (front)*       | Optical Pending         | Direct attach to SW1 x2 |                        | A?: 1100W PSU             | B?: 350W PSU             |                                   |
-| 21        |                             |                         |                         |                        |                           | -                        |                                   |
-| 20        |                             |                         |                         |                        |                           | -                        |                                   |
+| 21        |                             |                         |                         |                        |                           |                          |                                   |
+| 20        |                             |                         |                         |                        |                           |                          |                                   |
 | 19        |                             |                         |                         |                        |                           |                          |                                   |
 | 18        |                             |                         |                         |                        |                           |                          |                                   |
 | 17        | thorn-01                    | SW1-15 ?                | SW2-15 ?                | SW2-45 ?               | A11?: 460W 593188-B21     | B11?: 460W 593188-B21    |                                   |
