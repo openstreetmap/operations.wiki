@@ -23,7 +23,7 @@ See [AM6-Inventory](AM6-Inventory) for what's on the shelf.
 | 29        |                             |                         |                         |                        |                           |                          |                                   |
 | 28        |                             |                         |                         |                        |                           |                          |                                   |
 | 27        |                             |                         |                         |                        |                           |                          |                                   |
-| 26        | Cache ~~ & Cisco RPS 2300~~ |                         |                         |                        | A6: 750W C3K-PWR-750WAC   | B6: 750W C3K-PWR-750WAC  | To be deracked                    |
+| 26        | Cache  ~~& Cisco RPS 2300~~ |                         |                         |                        | A6: 750W C3K-PWR-750WAC   | B6: 750W C3K-PWR-750WAC  | To be deracked                    |
 | 25        | ~~Switch 1~~                |                         | Direct attach to SW2 x2 |                        | A7: ~100W Internal PSU    | Cabled to Cisco RPS 2300 | To be deracked                    |
 | 24        | ~~Switch 2~~                |                         | Direct attach to SW1 x2 |                        | Cabled to Cisco RPS 2300  | B7: ~100W Internal PSU   | To be deracked                    |
 | 23        | *Juniper SW1 (front)*       | Optical to Patch port 1 | Direct attach to SW2 x2 |                        | A?: 1100W PSU             | B?: 350W PSU             |                                   |
