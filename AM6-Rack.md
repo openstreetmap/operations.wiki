@@ -36,7 +36,7 @@ See [AM6-Inventory](AM6-Inventory) for what's on the shelf.
 | 16        | dulcy                       | SW1-17                  | SW2-17                  | SW1-45                 | A17: 1000W PWS-1K02A-1R   | B17: 1000W PWS-1K02A-1R  |                                   |
 | 15        | snap-01 (2U)                | SW1-18                  | SW2-18                  | SW2-46                 | A18: 1600W PWS-1K62A-1R   | B18: 1600W PWS-1K62A-1R  |                                   |
 | 14        | snap-01 (2U)                | -                       | -                       | -                      | -                         | -                        |                                   |
-| 13        | *spike-08*                  | SW1-? (cable U29-001)   | SW2-? (cable U29-002)   | OOB:? (cable U29-003)  | A?: 500W 720478-B21       | B?: 500W 720478-B21      |                                   |
+| 13        | *spike-08*                  | SW1-? (cable ?)         | SW2-? (cable ?)         | OOB:? (cable ?)        | A?: 500W 720478-B21       | B?: 500W 720478-B21      |                                   |
 | 12        |                             |                         |                         |                        |                           |                          |                                   |
 | 11        |                             |                         |                         |                        |                           |                          |                                   |
 | 10        |                             |                         |                         |                        |                           |                          |                                   |
