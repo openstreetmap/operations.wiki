@@ -57,4 +57,4 @@ See [AM6-Inventory](AM6-Inventory) for what's on the shelf.
 
 ## Errata
 _These are mistakes in labeling on-site_
-- ironbelly is missing a "1-48" label on it's OOB Ethernet
+- ironbelly is missing a "1-48" label on its OOB Ethernet
