@@ -1,8 +1,9 @@
 * Chef up server using the tile role if necessary
-* Download planet.pbf
+* Create a temporary directory for the planet file under `/store/tmp`
+* Download planet.pbf and check the md5sum
 * Stop chef-client, apache2, renderd and replicate services
-* Ensure postgresql is allowing enough connections
-* Load planet with `sudo -u tile osm2pgsql --slim --database=gis --cache=0 --flat-nodes=/store/database/nodes --number-processes=N --multi-geometry --hstore --style=/srv/tile.openstreetmap.org/styles/default/openstreetmap-carto.style --tag-transform-script=/srv/tile.openstreetmap.org/styles/default/openstreetmap-carto.lua planet-latest.osm.pbf`
+* Check the drive has space free with df -h `/var/lib/postgresql/*/main`
+* Load planet with `sudo -u tile osm2pgsql --slim --database=gis --cache=0 --flat-nodes=/store/database/nodes --number-processes=16 --multi-geometry --hstore --style=/srv/tile.openstreetmap.org/styles/default/openstreetmap-carto.style --tag-transform-script=/srv/tile.openstreetmap.org/styles/default/openstreetmap-carto.lua planet-latest.osm.pbf`
 * Create additional indexes using `/srv/tile.openstreetmap.org/styles/default/indexes.sql`
 * Initialise replication - place `sequence.txt` from before planet in `/var/lib/replicate` and start the replicate service and let the replication catch up
 * Start renderd
