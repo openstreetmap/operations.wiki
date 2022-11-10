@@ -4,7 +4,7 @@
 * Stop chef-client, apache2, renderd and replicate services
 * Check the drive has space free with df -h `/var/lib/postgresql/*/main`
 * Load planet with `sudo -u tile osm2pgsql --slim --database=gis --cache=0 --flat-nodes=/store/database/nodes --number-processes=16 --multi-geometry --hstore --style=/srv/tile.openstreetmap.org/styles/default/openstreetmap-carto.style --tag-transform-script=/srv/tile.openstreetmap.org/styles/default/openstreetmap-carto.lua planet-latest.osm.pbf`
-* Create additional indexes using `/srv/tile.openstreetmap.org/styles/default/indexes.sql`
+* Create additional indexes using `sudo -u tile psql -d gis -f /srv/tile.openstreetmap.org/styles/default/indexes.sql`
 * Initialise replication - place `sequence.txt` from before planet in `/var/lib/replicate` and start the replicate service and let the replication catch up
 * Start renderd
 * Render low zoom tiles with `sudo -u tile render_list --all --force --tile-dir=/srv/tile.openstreetmap.org/tiles --socket=/var/run/renderd/renderd.sock --num-threads=N --max-load=70 --min-zoom=0 --max-zoom=12`
