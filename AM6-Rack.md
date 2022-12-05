@@ -61,4 +61,4 @@
 - Plug 24 on both PDUs use C19/C13 adapters which are connected to UK sockets. PDU-A is a single socket. PDU-B is a 4x UK socket strip.
 - ironbelly is missing a "1-48" label on its OOB Ethernet
 - The Juniper 1000W PSUs use a IEC C15 connector. They are currently using orange adapters; replacement cables have been ordered.
-- The back of the rack is *very* tight between the PSUs. It is nearly impossible to take stuff out horizontally.
+- The back of the rack is *very* tight between the PDUs. It is nearly impossible to take stuff out horizontally out the back of the rack.
