@@ -12,7 +12,7 @@ Cat6a cables
 | 1.0m   |  8   |   7   |   7  |
 | 2.0m   |  8   |   7   |   9  |
 
-- 1m SMF fibre cable: 2
+- 1m SMF fibre cable: 1
 - 5m SMF fibre cable: 2
 
 ### Box 2
