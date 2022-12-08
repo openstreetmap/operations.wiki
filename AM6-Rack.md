@@ -56,8 +56,8 @@
 ## Notes
 
 - Black power cables for A side, white power cables for B side
-- Black ethernet cables for switch 1, white ethernet cables for switch 2
-- Blue ethernet cables for OOB
+- Black ethernet cables for switch 1 (top), blue ethernet cables for switch 2 (bottom)
+- Beige ethernet cables for OOB
 - Blue fiber for uplink
 - Plugs 8 and 16 on both PDUs are higher current C19 sockets with C19/C19 adapter and are not connected. Ethernet 8 and 16 are left unused on the switches to keep numbering consistent.
 - Plug 24 on both PDUs use C19/C13 adapters which are connected to UK sockets. PDU-A is a single socket. PDU-B is a 4x UK socket strip.
