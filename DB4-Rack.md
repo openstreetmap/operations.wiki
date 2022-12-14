@@ -57,3 +57,6 @@ See [DB4-Inventory](DB4-Inventory) for what's on the shelf.
 * Teltonika Networks TRM240 4G modem (on top, USB to OOB1)
 
 ## Notes
+* Ethernet Port 1 (Black cables) to Switch 1. (ports 1 to 24)
+* Ethernet Port 2 (Blue cables) to Switch 2. (ports 1 to 24)
+* OOB / Management (white/grey cable) alternating Switch 1 and Switch 2 (ports 25 to 48) 
