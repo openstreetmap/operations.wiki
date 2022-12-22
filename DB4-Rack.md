@@ -16,11 +16,11 @@ See [DB4-Inventory](DB4-Inventory) for what's on the shelf.
 |   36   | Box: Fibre cables + modules |                          |                  |             |                    |                    | IKEA Samla 11L box      |
 |   35   | Box: Ethernet cables        |                          |                  |             |                    |                    | IKEA Samla 64L box      |
 |   34   | Shelf (Sliding)             |                          |                  |             |                    |                    |                         |
-|   33   | horntail                    | ge-0/0/10                | ge-1/0/10        |             | PWS-1K22A-1R       | PWS-1K22A-1R       | Supermicro              |
-|   32   | snap-03                     | ge-0/0/11                | ge-1/0/11        |             | PWS-1K22A-1R       | PWS-1K22A-1R       | Supermicro              |
-|   31   |                             |                          |                  |             |                    |                    |                         |
-|   30   | longma                      | ge-0/0/12                | ge-1/0/12        |             | PWS-1K22A-1R       | PWS-1K22A-1R       | Supermicro              |
-|   29   |                             |                          |                  |             |                    |                    |                         |
+|   33   | horntail                    | ge-0/0/10                | ge-1/0/10        | ge-1/0/41   | PWS-1K22A-1R       | PWS-1K22A-1R       | Supermicro              |
+|   32   | snap-03                     | ge-0/0/11                | ge-1/0/11        | ge-1/0/42   | PWS-1K22A-1R       | PWS-1K22A-1R       | Supermicro              |
+|   31   | * PENDING HPE DL360 Gen10*  |                          |                  |             |                    |                    |                         |
+|   30   | longma                      | ge-0/0/12                | ge-1/0/12        | ge-1/0/43   | PWS-1K22A-1R       | PWS-1K22A-1R       | Supermicro              |
+|   29   | * PENDING HPE DL360 Gen10*  |                          |                  |             |                    |                    |                         |
 |   28   |                             |                          |                  |             |                    |                    |                         |
 |   27   |                             |                          |                  |             |                    |                    |                         |
 |   26   |                             |                          |                  |             |                    |                    |                         |
@@ -39,21 +39,21 @@ See [DB4-Inventory](DB4-Inventory) for what's on the shelf.
 |   13   | SW2: Juniper EX4300         | virtual chassis member   |                  |             |                    |                    |                         |
 |   12   | Cable Organiser SW2         |                          |                  |             |                    |                    |                         |
 |   11   |                             |                          |                  |             |                    |                    |                         |
-|   10   | jakelong                    | ge-0/0/9                 | ge-1/0/9         | OOB:        | 460W 656362-B21    | 460W 656362-B21    | HP DL360e Gen8          |
-|    9   | gorwen                      | ge-0/0/8                 | ge-1/0/8         | OOB:        | 460W 656362-B21    | 460W 656362-B21    | HP DL360e Gen8          |
-|    8   | culebre                     | ge-1/0/7 !!! SWAP !!!    | ge-0/0/7 !!!     | OOB:        | 1200W PWS-1K22A-1R | 1200W PWS-1K22A-1R |                         |
-|    7   | naga                        | ge-0/0/6                 | ge-1/0/6         | OOB:        | 500W 865408-B21    | 500W 865408-B21    | DL360 Gen9 - MXQ60102DG |
-|    6   | konqi                       | ge-0/0/5                 | ge-1/0/5         | OOB:        | 500W 865408-B21    | 500W 865408-B21    | DL360 Gen9 - MXQ52808WF |
-|    5   | idris                       | ge-0/0/4                 | ge-1/0/4         | OOB:        | 500W 865408-B21    | 500W 865408-B21    | DL360 Gen9 - MXQ60100KK |
-|    4   | spike-03                    | ge-0/0/3                 | ge-1/0/3         | OOB:        | 500W 865408-B21    | 500W 865408-B21    | DL360 Gen9 - MXQ509047R |
-|    3   | spike-02                    | ge-0/0/2                 | ge-1/0/2         | OOB:        | 500W 865408-B21    | 500W 865408-B21    | DL360 Gen9 - MXQ51403VV |
-|    2   | spike-01                    | ge-0/0/1                 | ge-1/0/1         | OOB:        | 500W 865408-B21    | 500W 865408-B21    | DL360 Gen9 - MXQ51403VV |
-|    1   | fafnir                      | ge-0/0/0                 | ge-1/0/0         | OOB:        | 500W 865408-B21    | 500W 865408-B21    | DL360 Gen9 - MXQ51402W3 |
+|   10   | jakelong                    | ge-0/0/9                 | ge-1/0/9         | ge-0/0/40   | 460W 656362-B21    | 460W 656362-B21    | HP DL360e Gen8          |
+|    9   | gorwen                      | ge-0/0/8                 | ge-1/0/8         | ge-1/0/40   | 460W 656362-B21    | 460W 656362-B21    | HP DL360e Gen8          |
+|    8   | culebre                     | ge-1/0/7 !!! SWAP !!!    | ge-0/0/7 !!!     | ge-0/0/39   | 1200W PWS-1K22A-1R | 1200W PWS-1K22A-1R |                         |
+|    7   | naga                        | ge-0/0/6                 | ge-1/0/6         | ge-1/0/39   | 500W 865408-B21    | 500W 865408-B21    | DL360 Gen9 - MXQ60102DG |
+|    6   | konqi                       | ge-0/0/5                 | ge-1/0/5         | ge-0/0/38   | 500W 865408-B21    | 500W 865408-B21    | DL360 Gen9 - MXQ52808WF |
+|    5   | idris                       | ge-0/0/4                 | ge-1/0/4         | ge-1/0/38   | 500W 865408-B21    | 500W 865408-B21    | DL360 Gen9 - MXQ60100KK |
+|    4   | spike-03                    | ge-0/0/3                 | ge-1/0/3         | ge-0/0/37   | 500W 865408-B21    | 500W 865408-B21    | DL360 Gen9 - MXQ509047R |
+|    3   | spike-02                    | ge-0/0/2                 | ge-1/0/2         | ge-1/0/37   | 500W 865408-B21    | 500W 865408-B21    | DL360 Gen9 - MXQ51403VV |
+|    2   | spike-01                    | ge-0/0/1                 | ge-1/0/1         | ge-0/0/36   | 500W 865408-B21    | 500W 865408-B21    | DL360 Gen9 - MXQ51403VV |
+|    1   | fafnir                      | ge-0/0/0                 | ge-1/0/0         | ge-1/0/36   | 500W 865408-B21    | 500W 865408-B21    | DL360 Gen9 - MXQ51402W3 |
 |        |                             |                          |                  |             |                    |                    |                         |
 
-* APC1 (left) - Zero U
-* APC2 (right) - Zero U
-* OOB1 (left) - Raspberry PI 4B (8GB)
+* APC1 (left) - Zero U - ge-1/0/47
+* APC2 (right) - Zero U - ge-0/0/47
+* OOB1 (left) - Raspberry PI 4B (8GB) - ge-1/0/46
 * Teltonika Networks TRM240 4G modem (on top, USB to OOB1)
 
 ## Notes
