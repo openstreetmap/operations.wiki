@@ -18,9 +18,9 @@ See [DB4-Inventory](DB4-Inventory) for what's on the shelf.
 |   34   | Shelf (Sliding)             |                          |                  |             |                    |                    |                         |
 |   33   | horntail                    | ge-0/0/10                | ge-1/0/10        | ge-1/0/41   | PWS-1K22A-1R       | PWS-1K22A-1R       | Supermicro              |
 |   32   | snap-03                     | ge-0/0/11                | ge-1/0/11        | ge-1/0/42   | PWS-1K22A-1R       | PWS-1K22A-1R       | Supermicro              |
-|   31   | * PENDING HPE DL360 Gen10*  |                          |                  |             |                    |                    |                         |
+|   31   | smaug                       | ge-1/0/13                | ge-0/0/13        | ?/0/44      |                    |                    |                         |
 |   30   | longma                      | ge-0/0/12                | ge-1/0/12        | ge-1/0/43   | PWS-1K22A-1R       | PWS-1K22A-1R       | Supermicro              |
-|   29   | * PENDING HPE DL360 Gen10*  |                          |                  |             |                    |                    |                         |
+|   29   | muirdris                    | ge-1/0/14                | ge-0/0/14        | ?/0/45      |                    |                    |                         |
 |   28   |                             |                          |                  |             |                    |                    |                         |
 |   27   |                             |                          |                  |             |                    |                    |                         |
 |   26   |                             |                          |                  |             |                    |                    |                         |
