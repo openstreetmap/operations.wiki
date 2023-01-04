@@ -8,6 +8,10 @@
   * `sudo pg_upgradecluster -v <new-version> -m upgrade -k <old-version> main`
 * Update `cookbooks/db/attributes/default.rb` in chef to new version
 * Run chef on master, wait for run to complete and check postgres is up and working
+* Analyse database
+  * `vacuumdb --all --verbose --analyze-in-stages --jobs=20`
+* Reindex users
+  * `reindexdb --table=users openstreetmap`
 * Stop chef on master
 * Stop postgres on master
 * Sync tablespaces to slaves
