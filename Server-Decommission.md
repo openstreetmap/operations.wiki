@@ -1,6 +1,6 @@
 Outline process for decommission of retired servers.
 
-1. Wipe disks. eg: `dd` in server recovery mode. Alternative is PXE boot shredos  
+1. Wipe disks. eg: `dd` in server recovery mode. Alternative is PXE boot shredos. Remember hotspares.
 2. Remove Chef config
 3. Remove from [DHCP in Chef](https://github.com/openstreetmap/chef/blob/master/cookbooks/dhcpd/templates/default/dhcpd.conf.erb)
 4. Remove [DNS from dnscontrol](https://github.com/openstreetmap/dns/) (forward and PTR)
