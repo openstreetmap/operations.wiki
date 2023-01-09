@@ -5,7 +5,7 @@ Entries with a * have an online quote tool.
 ## UK
 Any UK shipments to the EU must arrive with no customs owing. The datacenters do not act as importers.
 
-### Used HP machines
+### Used HPE machines
 * [Bargin Hardware](https://www.bargainhardware.co.uk/)*
 * [Intelligent Servers](http://www.intelligentservers.co.uk)*
 * [The ICC Group](https://icc4it.co.uk/refurbished-hp-servers/)
@@ -23,7 +23,7 @@ Any UK shipments to the EU must arrive with no customs owing. The datacenters do
 * [Rack Solutions](https://www.racksolutions.co.uk/)
 
 ## EU
-### Used HP machines
+### Used HPE machines
 * [Servermind](https://www.servermind.de/en/)
 * [serverschmiede](https://www.serverschmiede.com/)
 
@@ -32,7 +32,7 @@ Any UK shipments to the EU must arrive with no customs owing. The datacenters do
 * https://www.serverdirect.nl/en
 
 ## USA
-### Used HP machines
+### Used HPE machines
 * [Orange Computers](https://www.orangecomputers.com/node/?command=showhpbrand&comp=HP&brand=1U)
 
 ### New
