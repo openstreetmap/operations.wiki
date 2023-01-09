@@ -14,7 +14,7 @@ Any UK shipments to the EU must arrive with no customs owing. The datacenters do
 * [RackServers](https://www.rackservers.com/)*
 * [Boston](https://www.boston.co.uk/info/supermicro-servers.aspx)
 * [Broadberry](http://www.broadberry.co.uk/supermicro-rackmount-servers)
-* [Sentral Systems](http://www.sentralsystems.com/)
+* ~~[Sentral Systems](http://www.sentralsystems.com/)~~ No longer in business
 
 ### Cables
 * [CPC](https://cpc.farnell.com/)
