@@ -9,6 +9,8 @@
 * Ugrade master
   * `sudo pg_upgradecluster -v <new-version> -m upgrade -k <old-version> main`
 * Sync tablespaces to slaves
+  * `cd /etc/postgresql`
+  * `sudo rsync --verbose --archive --delete <old-version> <new-version> root@slave:/etc/postgresql`
   * `cd /var/lib/postgresql`
   * `sudo rsync --verbose --archive --delete --hard-links --size-only --no-inc-recursive <old-version> <new-version> root@slave:/var/lib/postgresql`
   * `cd /store/postgresql`
