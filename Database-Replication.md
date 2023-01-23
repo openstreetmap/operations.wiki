@@ -1,1 +1,1 @@
-* Create a base backup with `sudo -u postgres pg_basebackup --host=snap-01.ams.openstreetmap.org --username=replication --password --pgdata=/var/lib/postgresql/9.5/main --progress --verbose`
+* Create a base backup with `sudo -u postgres pg_basebackup --host=snap-01.ams.openstreetmap.org --username=replication --password --pgdata=/var/lib/postgresql/15/main --progress --verbose`
