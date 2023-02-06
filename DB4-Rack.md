@@ -18,9 +18,9 @@ See [DB4-Inventory](DB4-Inventory) for what's on the shelf.
 |   34   | Shelf (Sliding)             |                          |                  |             |                    |                    |                         |
 |   33   | horntail                    | ge-0/0/10                | ge-1/0/10        | ge-1/0/41   | PWS-1K22A-1R       | PWS-1K22A-1R       | Supermicro              |
 |   32   | snap-03                     | ge-0/0/11                | ge-1/0/11        | ge-1/0/42   | PWS-1K22A-1R       | PWS-1K22A-1R       | Supermicro              |
-|   31   | smaug                       | ge-1/0/13 !!! SWAP !!!   | ge-0/0/13 !!!    | ge-1/0/44   | 500W 720478-B21    | 500W 720478-B21    | DL360 Gen10 2 nvme only |
+|   31   | smaug                       | ge-0/0/13                | ge-1/0/13        | ge-1/0/44   | 500W 720478-B21    | 500W 720478-B21    | DL360 Gen10 2 nvme only |
 |   30   | longma                      | ge-0/0/12                | ge-1/0/12        | ge-1/0/43   | PWS-1K22A-1R       | PWS-1K22A-1R       | Supermicro              |
-|   29   | muirdris                    | ge-1/0/14 !!! SWAP !!!   | ge-0/0/14 !!!    | ge-1/0/45   | 500W 720478-B21    | 500W 720478-B21    | DL360 Gen10 2 nvme only |
+|   29   | muirdris                    | ge-0/0/14                | ge-1/0/14        | ge-1/0/45   | 500W 720478-B21    | 500W 720478-B21    | DL360 Gen10 2 nvme only |
 |   28   |                             |                          |                  |             |                    |                    |                         |
 |   27   |                             |                          |                  |             |                    |                    |                         |
 |   26   |                             |                          |                  |             |                    |                    |                         |
@@ -41,7 +41,7 @@ See [DB4-Inventory](DB4-Inventory) for what's on the shelf.
 |   11   |                             |                          |                  |             |                    |                    |                         |
 |   10   | jakelong                    | ge-0/0/9                 | ge-1/0/9         | ge-0/0/40   | 460W 656362-B21    | 460W 656362-B21    | HP DL360e Gen8          |
 |    9   | gorwen                      | ge-0/0/8                 | ge-1/0/8         | ge-1/0/40   | 460W 656362-B21    | 460W 656362-B21    | HP DL360e Gen8          |
-|    8   | culebre                     | ge-1/0/7 !!! SWAP !!!    | ge-0/0/7 !!!     | ge-0/0/39   | 1200W PWS-1K22A-1R | 1200W PWS-1K22A-1R |                         |
+|    8   | culebre                     | ge-0/0/7                 | ge-1/0/7         | ge-0/0/39   | 1200W PWS-1K22A-1R | 1200W PWS-1K22A-1R |                         |
 |    7   | naga                        | ge-0/0/6                 | ge-1/0/6         | ge-1/0/39   | 500W 865408-B21    | 500W 865408-B21    | DL360 Gen9 - MXQ60102DG |
 |    6   | konqi                       | ge-0/0/5                 | ge-1/0/5         | ge-0/0/38   | 500W 865408-B21    | 500W 865408-B21    | DL360 Gen9 - MXQ52808WF |
 |    5   | idris                       | ge-0/0/4                 | ge-1/0/4         | ge-1/0/38   | 500W 865408-B21    | 500W 865408-B21    | DL360 Gen9 - MXQ60100KK |
