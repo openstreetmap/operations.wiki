@@ -39,9 +39,9 @@ See [DB4-Inventory](DB4-Inventory) for what's on the shelf.
 |   13   | SW2: Juniper EX4300         | virtual chassis member   |                  |             | A12                      | B12                      |                         |
 |   12   | Cable Organiser SW2         |                          |                  |             |                          |                          |                         |
 |   11   |                             |                          |                  |             |                          |                          |                         |
-|   10   | jakelong                    | ge-0/0/9                 | ge-1/0/9         | ge-0/0/40   | A11 - 460W 656362-B21    | B?? - 460W 656362-B21    | HP DL360e Gen8          |
-|    9   | gorwen                      | ge-0/0/8                 | ge-1/0/8         | ge-1/0/40   | A?? - 460W 656362-B21    | B?? - 460W 656362-B21    | HP DL360e Gen8          |
-|    8   | culebre                     | ge-0/0/7                 | ge-1/0/7         | ge-0/0/39   | A?? - 1200W PWS-1K22A-1R | B?? - 1200W PWS-1K22A-1R |                         |
+|   10   | jakelong                    | ge-0/0/9                 | ge-1/0/9         | ge-0/0/40   | A11 - 460W 656362-B21    | B11 - 460W 656362-B21    | HP DL360e Gen8          |
+|    9   | gorwen                      | ge-0/0/8                 | ge-1/0/8         | ge-1/0/40   | A10 - 460W 656362-B21    | B10 - 460W 656362-B21    | HP DL360e Gen8          |
+|    8   | culebre                     | ge-0/0/7                 | ge-1/0/7         | ge-0/0/39   | A09 - 1200W PWS-1K22A-1R | B09 - 1200W PWS-1K22A-1R |                         |
 |    7   | naga                        | ge-0/0/6                 | ge-1/0/6         | ge-1/0/39   | A07 - 500W 865408-B21    | B07 - 500W 865408-B21    | DL360 Gen9 - MXQ60102DG |
 |    6   | konqi                       | ge-0/0/5                 | ge-1/0/5         | ge-0/0/38   | A06 - 500W 865408-B21    | B06 - 500W 865408-B21    | DL360 Gen9 - MXQ52808WF |
 |    5   | idris                       | ge-0/0/4                 | ge-1/0/4         | ge-1/0/38   | A05 - 500W 865408-B21    | B05 - 500W 865408-B21    | DL360 Gen9 - MXQ60100KK |
@@ -49,7 +49,7 @@ See [DB4-Inventory](DB4-Inventory) for what's on the shelf.
 |    3   | spike-02                    | ge-0/0/2                 | ge-1/0/2         | ge-1/0/37   | A03 - 500W 865408-B21    | B03 - 500W 865408-B21    | DL360 Gen9 - MXQ51403VV |
 |    2   | spike-01                    | ge-0/0/1                 | ge-1/0/1         | ge-0/0/36   | A02 - 500W 865408-B21    | B02 - 500W 865408-B21    | DL360 Gen9 - MXQ51403VV |
 |    1   | fafnir                      | ge-0/0/0                 | ge-1/0/0         | ge-1/0/36   | A01 - 500W 865408-B21    | B01 - 500W 865408-B21    | DL360 Gen9 - MXQ51402W3 |
-|    0   | oob                         | ge-0/0/46?               | ge-1/0/46?       | -           | A23 - 15W                | B23 - 15W          | Raspberry Pi 4          |
+|    0   | oob                         | ge-0/0/46?               | ge-1/0/46?       | -           | A23 - 15W                | B23 - 15W                | Raspberry Pi 4          |
 
 * APC1 (left) - Zero U - ge-1/0/47
 * APC2 (right) - Zero U - ge-0/0/47
