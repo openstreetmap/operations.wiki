@@ -49,7 +49,7 @@ See [DB4-Inventory](DB4-Inventory) for what's on the shelf.
 |    3   | spike-02                    | ge-0/0/2                 | ge-1/0/2         | ge-1/0/37   | A03 - 500W 865408-B21    | B03 - 500W 865408-B21    | DL360 Gen9 - MXQ51403VV |
 |    2   | spike-01                    | ge-0/0/1                 | ge-1/0/1         | ge-0/0/36   | A02 - 500W 865408-B21    | B02 - 500W 865408-B21    | DL360 Gen9 - MXQ51403VV |
 |    1   | fafnir                      | ge-0/0/0                 | ge-1/0/0         | ge-1/0/36   | A01 - 500W 865408-B21    | B01 - 500W 865408-B21    | DL360 Gen9 - MXQ51402W3 |
-|    0   | oob                         | ge-0/0/46?               | ge-1/0/46?       | -           | A23 - 15W                | B23 - 15W                | Raspberry Pi 4          |
+|    0   | oob                         | ge-0/0/46                | ge-1/0/46        | -           | A23 - 15W [SC0216](https://datasheets.raspberrypi.com/power-supply/usb-c-power-supply-product-brief.pdf) (via UK plug adapter)                | B23 - 15W [SC0443](https://datasheets.raspberrypi.com/power-supply/usb-c-power-supply-product-brief.pdf) (via UK plug adapter)                | Raspberry Pi 4          |
 
 * APC1 (left) - Zero U - ge-1/0/47
 * APC2 (right) - Zero U - ge-0/0/47
