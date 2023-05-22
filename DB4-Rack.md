@@ -34,7 +34,7 @@ See [DB4-Inventory](DB4-Inventory) for what's on the shelf.
 |   18   |                             |                          |                  |             |                          |                          |                         |
 |   17   |                             |                          |                  |             |                          |                          |                         |
 |   16   |                             |                          |                  |             |                          |                          |                         |
-|   15   | SW1: Juniper EX4300         | virtual chassis member   | PPP:0115:1254968: port 1 fibre uplink (B) |             | A13                      | B13                      |                         |
+|   15   | SW1: Juniper EX4300         | virtual chassis member   | PPP:0115:1254968: port 1 fibre uplink (B) xe-1/2/0 |             | A13                      | B13                      |                         |
 |   14   | Cable Organiser SW1         |                          |                  |             |                          |                          |                         |
 |   13   | SW2: Juniper EX4300         | virtual chassis member   |                  |             | A12                      | B12                      |                         |
 |   12   | Cable Organiser SW2         |                          |                  |             |                          |                          |                         |
