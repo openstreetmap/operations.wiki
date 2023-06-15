@@ -9,6 +9,7 @@
 ```
 /opt/wp-cli/wp --path=/srv/blog.example.org/wp/ user create *username* email@example.com --role=administrator
 ```
+Random password is returned via CLI command.
 
 # Disable User (aka remove roles)
 ```
