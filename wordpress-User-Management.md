@@ -2,7 +2,7 @@
 
 # User List
 ```
-/opt/wp-cli/wp --path=/srv/blog.example.org/wp/ user list`
+/opt/wp-cli/wp --path=/srv/blog.example.org/wp/ user list
 ```
 
 # Add User
