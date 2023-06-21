@@ -2,7 +2,7 @@ See [DB4-Inventory](DB4-Inventory) for what's on the shelf.
 
 | Rack # | Equipment                   | Network 1 - Black        | Network 2 - Blue | OOB Network | Power 1                  | Power 2                  | Notes                   |
 |:------:|-----------------------------|--------------------------|------------------|-------------|--------------------------|--------------------------|-------------------------|
-|   47   | Fibre Patch panel           | A:1 to A:6 | B: port 1 to SW2 (1G).         |             |                         |                          |            PPP:0115:1254967 (A) PPP:0115:1254968 (B)               |
+|   47   | Fibre Patch panels PPP:0115:1254967 (A) PPP:0115:1254968 (B)| Ports A:1 to A:6 A1: ge-1/2/2 22523102-A | Ports B:1 to B:6 B1: ge-0/2/2 21850720-A |             |                         |                          |            PPP:0115:1254967 (A) PPP:0115:1254968 (B)               |
 |   46   |                             |                          |                  |             |                          |                          |                         |
 |   45   |                             |                          |                  |             |                          |                          |                         |
 |   44   |                             |                          |                  |             |                          |                          |                         |
@@ -34,9 +34,9 @@ See [DB4-Inventory](DB4-Inventory) for what's on the shelf.
 |   18   |                             |                          |                  |             |                          |                          |                         |
 |   17   |                             |                          |                  |             |                          |                          |                         |
 |   16   |                             |                          |                  |             |                          |                          |                         |
-|   15   | SW1: Juniper EX4300         | virtual chassis member   | B:1 fibre uplink <-> ge-0/2/2  |             | A13                      | B13                      |                         |
+|   15   | SW1: Juniper EX4300         | virtual chassis member   | A:1 fibre uplink ge-1/2/2 22523102-A | Uplink on Fibre 3rd port | A13                      | B13                      |                         |
 |   14   | Cable Organiser SW1         |                          |                  |             |                          |                          |                         |
-|   13   | SW2: Juniper EX4300         | virtual chassis member   | A:0 fibre uplink <-> ge-1/2/2  |             | A12                      | B12                      |                         |
+|   13   | SW2: Juniper EX4300         | virtual chassis member   | B:1 fibre uplink ge-0/2/2 21850720-A | Uplink on Fibre 3rd port | A12                      | B12                      |                         |
 |   12   | Cable Organiser SW2         |                          |                  |             |                          |                          |                         |
 |   11   |                             |                          |                  |             |                          |                          |                         |
 |   10   | jakelong                    | ge-0/0/9                 | ge-1/0/9         | ge-0/0/40   | A11 - 460W 656362-B21    | B11 - 460W 656362-B21    | HP DL360e Gen8          |
