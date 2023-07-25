@@ -1,7 +1,5 @@
 See [DB4-Inventory](DB4-Inventory) for what's on the shelf.
 
-Here is the table with those server names turned into links:
-
 | Rack # | Equipment                   | Network 1 - Black        | Network 2 - Blue | OOB Network | Power 1                  | Power 2                  | Notes                   |
 |:------:|-----------------------------|--------------------------|------------------|-------------|--------------------------|--------------------------|-------------------------|
 |   47   | Fibre Patch panels PPP:0115:1254967 (A) PPP:0115:1254968 (B)| Ports A:1 to A:6 A1: ge-1/2/2 22523102-A | Ports B:1 to B:6 B1: ge-0/2/2 21850720-A |             |                         |                          |            PPP:0115:1254967 (A) PPP:0115:1254968 (B)               |
