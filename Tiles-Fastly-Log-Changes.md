@@ -113,6 +113,8 @@ AS
 SELECT
     COUNT(*) AS requests,
     COUNT(DISTINCT ip) AS distinct_ip,
+    SUM(size) AS size,
+    SUM(duration) AS duration,
     z,
     version,
     referer,
@@ -126,8 +128,6 @@ SELECT
     datacenter,
     region,
     status,
-    SUM(size) AS size,
-    SUM(duration) AS duration,
     cachehit,
     tls,
     render,
