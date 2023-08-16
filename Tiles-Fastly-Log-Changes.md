@@ -103,6 +103,63 @@ FROM logs.fastly_logs_v18
 WITH NO DATA;
 ```
 
+```sql
+CREATE TABLE logs.fastly_minimised_logs_v1
+WITH (
+    external_location = 's3://openstreetmap-tile-aggregated-logs/fastly_minimised_logs/v1',
+    partitioned_by = ARRAY['year', 'month', 'day', 'hour']
+)
+AS
+SELECT
+    COUNT(*) AS requests,
+    COUNT(DISTINCT ip) AS distinct_ip,
+    z,
+    version,
+    referer,
+    useragent,
+    secchua,
+    requestedwith,
+    accept,
+    acceptlang,
+    asn,
+    country,
+    datacenter,
+    region,
+    status,
+    SUM(size) AS size,
+    SUM(duration) AS duration,
+    cachehit,
+    tls,
+    render,
+    year,
+    month,
+    day,
+    hour
+FROM logs.fastly_success_logs_v1
+GROUP BY
+    z,
+    version,
+    referer,
+    useragent,
+    secchua,
+    requestedwith,
+    accept,
+    acceptlang,
+    asn,
+    country,
+    datacenter,
+    region,
+    status,
+    cachehit,
+    tls,
+    render,
+    year,
+    month,
+    day,
+    hour
+WITH NO DATA;
+```
+
 2. Verify it works with and any changes are appropriate
 3. Wait at least one day so there is current data for a full day in the new tables
 
