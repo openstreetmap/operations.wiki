@@ -161,9 +161,9 @@ WITH NO DATA;
 ```
 
 ```sql
-CREATE TABLE logs.fastly_tile_logs_v1
+CREATE TABLE logs.fastly_location_logs_v1
 WITH (
-    external_location = 's3://openstreetmap-tile-aggregated-logs/fastly_tile_logs/v1',
+    external_location = 's3://openstreetmap-tile-aggregated-logs/fastly_location_logs/v1',
     partitioned_by = ARRAY['year', 'month', 'day', 'hour']
 )
 AS
