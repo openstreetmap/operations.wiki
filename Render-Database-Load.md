@@ -1,3 +1,5 @@
+## Database Load
+
 * Chef up server using the tile role if necessary
 * Create a temporary directory for the planet file under `/store/tmp`
 * Download planet.pbf and check the md5sum
@@ -9,3 +11,12 @@
 * Run chef-client which should fix the database permissions and start renderd and apache2
 * Render low zoom tiles with `sudo -u tile render_list --all --force --tile-dir=/srv/tile.openstreetmap.org/tiles --socket=/var/run/renderd/renderd.sock --num-threads=N --max-load=70 --min-zoom=0 --max-zoom=12`
 
+## Fastly setup
+* Check server is responding to HTTP with `https://<servername>.openstreetmap.org/`
+* Log into Fastly Manage and create new configuration version
+* Add a new host under Origins->Hosts with hostname of new server
+* Attach host to request disabled condition
+* Edit host to have a name of server name (not domain name), certificate hostname of render.openstreetmap.org, SNI hostname of render.openstreetmap.org, health check of GET /0/0/0.png, and first byte timeout of 12000
+* Edit Define Directors VCL snippet to add new backend to appropriate groups with a weight of 1. A new server should start with <1% of a region's traffic
+* Edit respond to healthcheck endpoint VCL snippet to include new server
+* Review new config and activate
