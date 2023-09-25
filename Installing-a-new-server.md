@@ -27,5 +27,5 @@ Once you have received the confirmation the server is up and have a copy of the 
 # Post OS install
 * [Switch to using optimal LBA sectors for NVMe](https://www.bjonnh.net/article/20210721_nvme4k/)
 * Install latest NVMe firmware
-* sudo useradd -m -s /bin/bash tomh; sudo usermod -a -G adm,cdrom,sudo,dip,plugdev,lxd tomh; sudo passwd tomh
+* `sudo useradd -m -s /bin/bash tomh; sudo usermod -a -G adm,cdrom,sudo,dip,plugdev,lxd tomh; sudo passwd tomh`
 * [Hand over for Chef](Enrolling-a-Machine-in-Chef)
