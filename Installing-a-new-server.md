@@ -11,7 +11,7 @@
 # First Time Boot Setup (HPE DL360 Gen10)
 Once you have received the confirmation the server is up and have a copy of the iLO/management password. Proceed as follows.
 
-* Reset BIOS to default if unsure. !!! Be very careful if doing this on a Supermicro or other server as you may need to set the PCIE bifurcation mode !!!
+* Reset BIOS to default if unsure. !!! Be very careful if doing this on a Supermicro or other server as you may need to set the PCI-E bifurcation mode !!!
 * BIOS: [Set: redundant power supply mode](https://techlibrary.hpe.com/docs/iss/proliant-gen10-uefi/s_set_redundant_power_mode.html) to High Efficiency Mode (Auto)
 * BIOS: [Set: automatic power-on state: Always Power On](https://techlibrary.hpe.com/docs/iss/proliant-gen10-uefi/s_set_auto_power.html)
 * BIOS: If Amsterdam, Dublin or OSUOSL [set PXE (IPv4) on required NIC as first UEFI boot option](https://techlibrary.hpe.com/docs/iss/proliant-gen10-uefi/GUID-D7147C7F-2016-0901-0A6A-0000000004A2.html?hl=order). This will allow the server to boot [netboot.xyz](https://netboot.xyz/) which provider Ubuntu + Debian as installer options.
