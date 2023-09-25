@@ -29,4 +29,3 @@ Once you have received the confirmation the server is up and have a copy of the 
 * Install latest NVMe firmware
 * sudo useradd -m -s /bin/bash tomh; sudo usermod -a -G adm,cdrom,sudo,dip,plugdev,lxd tomh; sudo passwd tomh
 * [Hand over for Chef](Enrolling-a-Machine-in-Chef)
-* if HPE DL360 Gen10 set 
