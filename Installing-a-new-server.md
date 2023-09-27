@@ -11,12 +11,14 @@
 # First Time Boot Setup (HPE DL360 Gen10)
 Once you have received the confirmation the server is up and have a copy of the iLO/management password. Proceed as follows.
 
+* Add iLO/management password to gopass
 * Reset BIOS to default if unsure. !!! Be very careful if doing this on a Supermicro or other server as you may need to set the PCI-E bifurcation mode !!!
 * BIOS: [Set: redundant power supply mode](https://techlibrary.hpe.com/docs/iss/proliant-gen10-uefi/s_set_redundant_power_mode.html) to High Efficiency Mode (Auto)
 * BIOS: [Set: automatic power-on state: Always Power On](https://techlibrary.hpe.com/docs/iss/proliant-gen10-uefi/s_set_auto_power.html)
 * BIOS: [Set NUMA Group Size Clustered](https://techlibrary.hpe.com/docs/iss/proliant-gen10-uefi/GUID-D7147C7F-2016-0901-0A72-000000000B3A.html?hl=numa,clustered)
 * BIOS: If Amsterdam, Dublin or OSUOSL [set PXE (IPv4) on required NIC as first UEFI boot option](https://techlibrary.hpe.com/docs/iss/proliant-gen10-uefi/GUID-D7147C7F-2016-0901-0A6A-0000000004A2.html?hl=order). This will allow the server to boot [netboot.xyz](https://netboot.xyz/) which provider Ubuntu + Debian as installer options.
 * If the server failed to boot from PXE, it could be that ethernet port 1 and port 2 cables are the wrong way around, LACP force-up is only enabled on Switch 1. [See config change for temporary flipping this on the switches. ](https://github.com/openstreetmap/oxidized-configs/commit/175382ce522ad2357b4a4e788947d7f1a5fcae61) (private repo). Make sure to fix the cables like https://github.com/openstreetmap/operations/issues/960
+* Method TBC (remove post-install): [Switch to using optimal LBA sectors for NVMe](https://www.bjonnh.net/article/20210721_nvme4k/)
 
 # Ubuntu install
 * Enable LACP at install time. Amsterdam and Dublin use LACP (IEEE 802.3ad) with hash layer3+4.
