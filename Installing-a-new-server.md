@@ -21,7 +21,7 @@ Once you have received the confirmation the server is up and have a copy of the 
 * Method TBC (remove post-install): [Switch to using optimal LBA sectors for NVMe](https://www.bjonnh.net/article/20210721_nvme4k/)
 
 # Ubuntu install
-* Enable LACP at install time. Amsterdam and Dublin use LACP (IEEE 802.3ad) with hash layer3+4.
+* Enable LACP at install time. Amsterdam and Dublin use LACP (IEEE 802.3ad) with hash layer3+4, other sites use Linux bond active-backup mode.
 * Use manual partitioning. Use GPT label. "Use as boot device" on primary disk, "User as another boot device" on secondary disk. Only create a partition on primary and secondary disks using 100% of free space. Create RAID md0, md0 format as ext4 use as / (root). No swap partition.
 * First user becomes UID 1000. "grant"
 * Enable SSH with password.
