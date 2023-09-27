@@ -30,4 +30,5 @@ Once you have received the confirmation the server is up and have a copy of the 
 * [Switch to using optimal LBA sectors for NVMe](https://www.bjonnh.net/article/20210721_nvme4k/)
 * Install latest NVMe firmware
 * `sudo useradd -m -s /bin/bash tomh; sudo usermod -a -G adm,cdrom,sudo,dip,plugdev,lxd tomh; sudo passwd tomh`
+* Change ext4 reserve space from 5% to 1% as suitable.
 * [Hand over for Chef](Enrolling-a-Machine-in-Chef)
