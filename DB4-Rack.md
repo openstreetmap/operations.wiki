@@ -21,8 +21,8 @@ See [DB4-Inventory](DB4-Inventory) for what's on the shelf.
 |   31   | [smaug](https://hardware.osm.org/servers/smaug.openstreetmap.org/)       | ge-0/0/13                | ge-1/0/13        | ge-1/0/44   | A19 - 500W 720478-B21    | B19 - 500W 720478-B21    | DL360 Gen10 - 2x NVMe only |
 |   30   | [longma](https://hardware.osm.org/servers/longma.openstreetmap.org/)     | ge-0/0/12                | ge-1/0/12        | ge-1/0/43   | A18 - PWS-1K22A-1R       | B18 - PWS-1K22A-1R       | Supermicro              |
 |   29   | [muirdris](https://hardware.osm.org/servers/muirdris.openstreetmap.org/) | ge-0/0/14                | ge-1/0/14        | ge-1/0/45   | A20 - 500W 720478-B21    | B20 - 500W 720478-B21    | DL360 Gen10 - 2x NVMe only |
-|   28   | [fume](https://hardware.osm.org/servers/fume.openstreetmap.org/)         | ge-0/0/15                | ge-1/0/15        | ge-1/0/34   | FIXME 500W 865408-B21    | FIXME 500W 865408-B21    | DL360 Gen10 - 10x NVMe|
-|   27   | DL360 Gen10 TBC                                                          | ge-0/0/16 TBC | ge-1/0/16 TBC   | ge-0/0/TBC   | FIXME 500W 865408-B21  | FIXME 500W 865408-B21   | DL360 Gen10 - 10x NVMe|
+|   28   | [fume](https://hardware.osm.org/servers/fume.openstreetmap.org/)         | ge-0/0/15                | ge-1/0/15        | ge-1/0/34   | B22 500W 865408-B21      | A22 500W 865408-B21      | DL360 Gen10 - 10x NVMe|
+|   27   | [grisu](https://hardware.osm.org/servers/grisu.openstreetmap.org/)       | ge-0/0/16                | ge-1/0/16        | ge-0/0/34   | B21 - 500W 865408-B21    | A21 500W 865408-B21      | DL360 Gen10 - 10x NVMe|
 |   26   |                             |                          |                  |             |                          |                          |                         |
 |   25   |                             |                          |                  |             |                          |                          |                         |
 |   24   |                             |                          |                  |             |                          |                          |                         |
