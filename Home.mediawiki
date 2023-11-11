@@ -1,3 +1,4 @@
 Operations Procedures:
 
-* [@Wikipedia](https://github.com/openstreetmap/operations/wiki)
+* [Wikipedia](https://github.com/openstreetmap)
+(www.wikipedia.org)
