@@ -12,7 +12,7 @@
 * Render low zoom tiles with `sudo -u tile render_list --all --force --tile-dir=/srv/tile.openstreetmap.org/tiles --socket=/var/run/renderd/renderd.sock --num-threads=N --max-load=70 --min-zoom=0 --max-zoom=12`
 
 ## Fastly setup
-* Check server is responding to HTTP with `https://<servername>.openstreetmap.org/`
+* Check server is responding to HTTP with `https://<servername>.openstreetmap.org/` and `https://<servername>.openstreetmap.org/0/0/0.png`
 * Log into Fastly Manage and create new configuration version
 * Add a new host under Origins->Hosts with hostname of new server
 * Attach host to request disabled condition
