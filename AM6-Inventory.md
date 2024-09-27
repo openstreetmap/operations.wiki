@@ -1,6 +1,13 @@
 # AM6 inventory
 
 ## Rack shelf
+- Screwdriver set
+- Bolt set
+- 2x 4TB SAS 3.5" (Seagate Exos 7E8)
+- 1x LX fibre module (juniper 740-011614)
+- 2x HPE SFF caddies (Gen9)
+- 1x HPE 500W PSU (723595-101)
+
 
 ### Box 1
 
@@ -9,7 +16,7 @@ Cat6a cables
 | Length | Blue | Black | Grey |
 |-------:|-----:|------:|-----:|
 | 0.5m   | 14   |  15   |  14  |
-| 1.0m   |  8   |   7   |   7  |
+| 1.0m   |  low |  low  |  low |
 | 2.0m   |  8   |   7   |   9  |
 
 - 1m SMF fibre cable: 1
@@ -21,7 +28,7 @@ IEC power cables
 | Length | White | Black |
 |-------:|------:|------:|
 |  0.5m  |     5 |     6 |
-|  1.0m  |     5 |     3 |
+|  1.0m  |   low |   low |
 |  2.0m  |     4 |     6 |
 
 ### Box 3
