@@ -3,7 +3,7 @@
 ```
 <div style="background-color: #ffe6e6; border: 1px solid #ff4d4d; padding: 10px; border-radius: 5px; text-align: center; font-weight: bold;">
 This mailing list is now retired. Please join the discussion on the 
-<a href="https://community.openstreetmap.org/c/communities/za/57" style="color: #d00000; text-decoration: underline;">South African Community Forum</a>.
+<a href="https://community.openstreetmap.org/" style="color: #d00000; text-decoration: underline;">Community Forum</a>.
 </div>
 ```
 * List Admin Set list Privacy `advertised` to No.
