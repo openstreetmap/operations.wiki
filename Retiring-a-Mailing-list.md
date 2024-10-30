@@ -6,9 +6,9 @@ This mailing list is now retired. Please join the discussion on the
 <a href="https://community.openstreetmap.org/c/communities/za/57" style="color: #d00000; text-decoration: underline;">South African Community Forum</a>.
 </div>
 ```
-* List Admin Set list `advertised` to no.
-* List Admin Set list `emergency` to yes.
+* List Admin Set list Privacy `advertised` to No.
+* List Admin Set list Privacy `subscribe_policy` to Confirm and approve
+* List Admin Set list General `emergency` to Yes.
 * List Admin Set list Privacy / Sender Filter `generic_nonmember_action` to discard.
 * List Admin Set list Privacy / Sender Filter `member_moderation_action` to reject
-* List Admin Set list Privacy / Subscription Rules `subscribe_policy` to Confirmand approve
 * Later: Final step is `rmlist` cli to deleted list, archive kept by default.
