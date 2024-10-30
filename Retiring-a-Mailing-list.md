@@ -1,4 +1,4 @@
-* Post a retirement message to list [Example](https://lists.openstreetmap.org/pipermail/talk-za/2024-October/001326.html)
+* Post a retirement message to the list [Example](https://lists.openstreetmap.org/pipermail/talk-za/2024-October/001326.html)
 * List Admin Set list `info` to something like:
 ```
 <div style="background-color: #ffe6e6; border: 1px solid #ff4d4d; padding: 10px; border-radius: 5px; text-align: center; font-weight: bold;">
