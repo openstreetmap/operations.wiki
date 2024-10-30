@@ -11,3 +11,4 @@ This mailing list is now retired. Please join the discussion on the
 * Admin Set list Privacy / Sender Filter `generic_nonmember_action` to discard.
 * Admin Set list Privacy / Sender Filter `member_moderation_action` to reject
 * Admin Set list Privacy / Subscription Rules `subscribe_policy` to Confirmand approve
+* Later: Final step is `rmlist` cli to deleted list, archive kept by default.
