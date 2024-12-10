@@ -3,7 +3,6 @@
 ## Rack shelf
 - Screwdriver set
 - Bolt set
-- 2x 4TB SAS 3.5" (Seagate Exos 7E8)
 - 1x LX fibre module (juniper 740-011614)
 - 2x HPE SFF caddies (Gen9)
 - 1x HPE 500W PSU (723595-101)
