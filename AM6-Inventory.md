@@ -6,6 +6,9 @@
 - 1x LX fibre module (juniper 740-011614)
 - 2x HPE SFF caddies (Gen9)
 - 1x HPE 500W PSU (723595-101)
+- 2x Juniper 10G SMF LR
+- 2x FS.com Compatible Juniper 10G SMF LR
+- 2x 4m SMF OS2 9/125 SMF Patch Cables LC
 
 
 ### Box 1
