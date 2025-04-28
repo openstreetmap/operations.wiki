@@ -5,7 +5,11 @@
 3. SSH into the server and
     1. Start a `screen` session to protect against disconnections
     1. Stop tilekiln with `sudo service tilekiln stop`
-    2. Remove any monitoring connections and drop the database with `sudo -u postgres psql -d postgres -c "select pg_terminate_backend(pid) from pg_stat_activity where datname = 'spirit'" && sudo -u postgres dropdb spirit`
-    3. Download the latest planet to your home directory
-    4. Check that chef has recreated the `spirit` database with `psql -l`
-    5. Import the planet file with `sudo -u tileupdate import-planet --cache 60000 <planet file pbf>`. Adjust the `--cache` parameter if needed.
+    1. Remove any monitoring connections and drop the database with `sudo -u postgres psql -d postgres -c "select pg_terminate_backend(pid) from pg_stat_activity where datname = 'spirit'" && sudo -u postgres dropdb spirit`
+    1. Download the latest planet to your home directory
+    1. Check that chef has recreated the `spirit` database with `psql -l`
+    1. Import the planet file with `sudo -u tileupdate import-planet --cache 60000 <planet file pbf>`. Adjust the `--cache` parameter if needed.
+    1. Set `[:vectortile][:replication][:enabled]` to `true` for the node and wait for chef to update
+    1. *OPTIONAL* Delete existing tiles with `sudo -u tileupdate /opt/tilekiln/bin/tilekiln storage delete --config /srv/vector.openstreetmap.org/spirit/shortbread.yaml --storage-dbname tiles`
+
+    
