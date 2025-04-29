@@ -9,6 +9,7 @@
     1. Download the latest planet to your home directory
     1. Check that chef has recreated the `spirit` database with `psql -l`
     1. Import the planet file with `sudo -u tileupdate import-planet --cache 60000 <planet file pbf>`. Adjust the `--cache` parameter if needed.
+    1. Restart the osm2pgsql prometheus exporter with `sudo service prometheus-osm2pgsql-exporter restart`
     1. Set `[:vectortile][:replication][:enabled]` to `true` for the node and wait for chef to update
     1. *OPTIONAL* Delete existing tiles with `sudo -u tileupdate /opt/tilekiln/bin/tilekiln storage delete --config /srv/vector.openstreetmap.org/spirit/shortbread.yaml --storage-dbname tiles`
 
