@@ -6,7 +6,7 @@
     1. Start a `screen` session to protect against disconnections
     1. Stop tilekiln with `sudo service tilekiln stop`
     1. Remove any monitoring connections and drop the database with `sudo -u postgres psql -d postgres -c "select pg_terminate_backend(pid) from pg_stat_activity where datname = 'spirit'" && sudo -u postgres dropdb spirit`
-    1. *Update columns or drop tiles DB if schema columns have changed*
+    1. *Update columns or drop tiles DB if schema columns have changed, e.g. `psql -d tiles -c 'DROP SCHEMA tilekiln CASCADE';`*
     1. Download the latest planet to your home directory
     1. Check that chef has recreated the `spirit` database with `psql -l`
     1. Import the planet file with `sudo -u tileupdate import-planet --cache 60000 <planet file pbf>`. Adjust the `--cache` parameter if needed.
