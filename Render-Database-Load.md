@@ -14,9 +14,4 @@
 ## Fastly setup
 * Check server is responding to HTTP with `https://<servername>.openstreetmap.org/` and `https://<servername>.openstreetmap.org/0/0/0.png`
 * Log into Fastly Manage and create new configuration version
-* Add a new host under Origins->Hosts with hostname of new server
-* Attach host to request disabled condition
-* Edit host to have a name of server name (not domain name), certificate hostname of render.openstreetmap.org, SNI hostname of render.openstreetmap.org, health check of GET /0/0/0.png, and first byte timeout of 12000
-* Edit Define Directors VCL snippet to add new backend to appropriate groups with a weight of 1. A new server should start with <1% of a region's traffic
-* Edit respond to healthcheck endpoint VCL snippet to include new server
-* Review new config and activate
+* PR adding the server `tile_backends` in https://github.com/openstreetmap/opentofu-fastly/blob/main/tile.tf and add the server and initial low weight in https://github.com/openstreetmap/opentofu-fastly/blob/main/snippets/tile.openstreetmap.org/init/define-directors.vcl (Merged PRs deploy). GitHub repo is private.
