@@ -13,5 +13,4 @@
 
 ## Fastly setup
 * Check server is responding to HTTP with `https://<servername>.openstreetmap.org/` and `https://<servername>.openstreetmap.org/0/0/0.png`
-* Log into Fastly Manage and create new configuration version
 * PR adding the server `tile_backends` in https://github.com/openstreetmap/opentofu-fastly/blob/main/tile.tf and add the server and initial low weight in https://github.com/openstreetmap/opentofu-fastly/blob/main/snippets/tile.openstreetmap.org/init/define-directors.vcl (Merged PRs deploy). GitHub repo is private.
