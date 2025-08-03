@@ -1,3 +1,5 @@
+* In advance:
+  * Install new postgres packages on each machine
 * Take site offline
 * Stop chef on all database servers
 * Let osmdbt on master capture logs for most recent changes
