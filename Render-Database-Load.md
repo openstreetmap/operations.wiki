@@ -7,7 +7,6 @@
 * Check the drive has space free with `df -h /var/lib/postgresql/*/main`
 * Load planet with `sudo -u tile osm2pgsql --slim --database=gis --cache=80000 --flat-nodes=/store/database/nodes --number-processes=16 --multi-geometry --hstore --style=/srv/tile.openstreetmap.org/styles/default/openstreetmap-carto.style --tag-transform-script=/srv/tile.openstreetmap.org/styles/default/openstreetmap-carto.lua planet-latest.osm.pbf`
 * Create additional indexes using `sudo -u tile psql -d gis -f /srv/tile.openstreetmap.org/styles/default/indexes.sql`
-* Create functions using `sudo -u tile psql -d gis -f /srv/tile.openstreetmap.org/styles/default/functions.sql`
 * Initialise replication - `sudo -u tile osm2pgsql-replication init -d gis`
 * Run chef-client which should fix the database permissions and start apache2, renderd and the replication service
 * Let replication bring the database up to date
