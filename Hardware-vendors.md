@@ -29,7 +29,7 @@ Any UK shipments to the EU must arrive with no customs owing. The datacenters do
 
 ## USA
 ### Used HPE machines
-* [Orange Computers](https://www.orangecomputers.com/node/?command=showhpbrand&comp=HP&brand=1U)
+* ~~[Orange Computers](https://www.orangecomputers.com/node/?command=showhpbrand&comp=HP&brand=1U)~~
 
 ### New
 * [Silicon Mechanics](https://www.siliconmechanics.com/)
