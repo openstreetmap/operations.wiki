@@ -201,3 +201,4 @@ WITH NO DATA;
 3. Wait at least one day so there is current data for a full day in the new tables
 
 ## Adjust log analysis queries
+Insert stuff here about updating tilelog
