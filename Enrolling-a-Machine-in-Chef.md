@@ -18,7 +18,7 @@ On the new machine:
 * Check [chef client version](https://github.com/openstreetmap/chef/blob/master/cookbooks/chef/attributes/default.rb)
 * Download [chef client](https://downloads.chef.io/chef#ubuntu) making sure to select the correct version
 * Install chef client with `dpkg`
-* Create `/etc/chef` directory
+* Create `/etc/chef` and `/var/log/chef` directories
 * Create `/etc/chef/client.pem` containing private key from the server
 * Set hostname with `hostnamectl set-hostname <hostname>.openstreetmap.org`
 * Run chef with `chef-client -S https://chef.openstreetmap.org/`
