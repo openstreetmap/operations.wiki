@@ -49,7 +49,7 @@ STORED AS INPUTFORMAT
 OUTPUTFORMAT 
   'org.apache.hadoop.hive.ql.io.HiveIgnoreKeyTextOutputFormat'
 LOCATION
-  's3://openstreetmap-fastly-logs/tile/v19'
+  's3://openstreetmap-fastly-raster-logs/tile/v19'
 TBLPROPERTIES (
   'has_encrypted_data'='false', 
   'projection.day.digits'='2', 
