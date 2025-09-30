@@ -67,23 +67,27 @@ TBLPROPERTIES (
 ```
 Make a new aggregation table, if applicable
 ```sql
-CREATE TABLE logs.fastly_success_logs_v1
+-- This uses the insert statement from tilelog to get all the types correct
+
+CREATE TABLE logs.fastly_raster_success_logs_v2
 WITH (
-    external_location = 's3://openstreetmap-tile-aggregated-logs/fastly_success_logs/v1',
+    external_location = 's3://openstreetmap-fastly-raster-processed-logs/success_logs/v2',
     partitioned_by = ARRAY['year', 'month', 'day', 'hour']
 )
 AS
 SELECT
     time,
     ip,
-    CAST(regexp_extract(request, {regex}, 1) AS integer) AS z,
-    CAST(regexp_extract(request, {regex}, 2) AS integer) AS x,
-    CAST(regexp_extract(request, {regex}, 3) AS integer) AS y,
+    CAST(regexp_extract(request, '^GET /(\d{1,2})/(\d{1,6})/(\d{1,6})\.png', 1) AS integer) AS z,
+    CAST(regexp_extract(request, '^GET /(\d{1,2})/(\d{1,6})/(\d{1,6})\.png', 2) AS integer) AS x,
+    CAST(regexp_extract(request, '^GET /(\d{1,2})/(\d{1,6})/(\d{1,6})\.png', 3) AS integer) AS y,
     regexp_extract(request, ' HTTP/(.+?)$', 1) AS version,
     host,
     referer,
     useragent,
     secchua,
+    fetchsite,
+    origin
     requestedwith,
     accept,
     acceptlang,
@@ -101,12 +105,12 @@ SELECT
     month,
     day,
     hour
-FROM logs.fastly_logs_v18
+FROM logs.fastly_raster_logs_v19
 WITH NO DATA;
 ```
 
 ```sql
-CREATE TABLE logs.fastly_minimised_logs_v1
+CREATE TABLE logs.fastly_minimised_logs_v2
 WITH (
     external_location = 's3://openstreetmap-tile-aggregated-logs/fastly_minimised_logs/v1',
     partitioned_by = ARRAY['year', 'month', 'day', 'hour']
@@ -122,6 +126,8 @@ SELECT
     referer,
     useragent,
     secchua,
+    fetchsite,
+    origin,
     requestedwith,
     accept,
     acceptlang,
@@ -137,7 +143,7 @@ SELECT
     month,
     day,
     hour
-FROM logs.fastly_success_logs_v1
+FROM logs.fastly_success_logs_v2
 GROUP BY
     z,
     version,
@@ -184,7 +190,7 @@ SELECT
     month,
     day,
     hour
-FROM logs.fastly_success_logs_v1
+FROM logs.fastly_success_logs_v2
 GROUP BY
     z,
     x,
