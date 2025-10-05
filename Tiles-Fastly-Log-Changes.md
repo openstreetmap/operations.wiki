@@ -151,6 +151,8 @@ GROUP BY
     referer,
     useragent,
     secchua,
+    fetchsite,
+    origin,
     requestedwith,
     accept,
     acceptlang,
