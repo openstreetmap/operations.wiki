@@ -72,7 +72,8 @@ Make a new aggregation table, if applicable
 CREATE TABLE logs.fastly_raster_success_logs_v2
 WITH (
     external_location = 's3://openstreetmap-fastly-raster-processed-logs/success_logs/v2',
-    partitioned_by = ARRAY['year', 'month', 'day', 'hour']
+    partitioned_by = ARRAY['year', 'month', 'day', 'hour'],
+    write_compression = 'ZSTD'
 )
 AS
 SELECT
@@ -87,7 +88,7 @@ SELECT
     useragent,
     secchua,
     fetchsite,
-    origin
+    origin,
     requestedwith,
     accept,
     acceptlang,
