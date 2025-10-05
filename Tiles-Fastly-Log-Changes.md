@@ -144,7 +144,7 @@ SELECT
     month,
     day,
     hour
-FROM logs.fastly_success_logs_v2
+FROM logs.fastly_raster_success_logs_v2
 GROUP BY
     z,
     version,
@@ -191,7 +191,7 @@ SELECT
     month,
     day,
     hour
-FROM logs.fastly_success_logs_v2
+FROM logs.fastly_raster_success_logs_v2
 GROUP BY
     z,
     x,
