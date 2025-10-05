@@ -113,7 +113,7 @@ WITH NO DATA;
 ```sql
 CREATE TABLE logs.fastly_minimised_logs_v2
 WITH (
-    external_location = 's3://openstreetmap-raster-tile-aggregated-logs/fastly_minimised_logs/v1',
+    external_location = 's3://openstreetmap-raster-tile-aggregated-logs/fastly_minimised_logs/v2',
     partitioned_by = ARRAY['year', 'month', 'day', 'hour']
 )
 AS
@@ -172,9 +172,9 @@ WITH NO DATA;
 ```
 
 ```sql
-CREATE TABLE logs.fastly_location_logs_v1
+CREATE TABLE logs.fastly_location_logs_v2
 WITH (
-    external_location = 's3://openstreetmap-tile-aggregated-logs/fastly_location_logs/v1',
+    external_location = 's3://openstreetmap-raster-tile-aggregated-logs/fastly_location_logs/v2',
     partitioned_by = ARRAY['year', 'month', 'day', 'hour']
 )
 AS
@@ -187,8 +187,6 @@ SELECT
     x,
     y,
     country,
-    datacenter,
-    region,
     year,
     month,
     day,
@@ -199,8 +197,6 @@ GROUP BY
     x,
     y,
     country,
-    datacenter,
-    region,
     year,
     month,
     day,
