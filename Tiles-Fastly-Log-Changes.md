@@ -69,9 +69,9 @@ Make a new aggregation table, if applicable
 ```sql
 -- This uses the insert statement from tilelog to get all the types correct
 
-CREATE TABLE logs.fastly_raster_success_logs_v2
+CREATE TABLE logs.fastly_raster_success_logs_v3
 WITH (
-    external_location = 's3://openstreetmap-fastly-raster-processed-logs/success_logs/v2',
+    external_location = 's3://openstreetmap-fastly-raster-processed-logs/success_logs/v3',
     partitioned_by = ARRAY['year', 'month', 'day', 'hour'],
     write_compression = 'ZSTD'
 )
@@ -111,9 +111,9 @@ WITH NO DATA;
 ```
 
 ```sql
-CREATE TABLE logs.fastly_raster_minimised_logs_v1
+CREATE TABLE logs.fastly_raster_minimised_logs_v3
 WITH (
-    external_location = 's3://openstreetmap-raster-tile-aggregated-logs/fastly_minimised_logs/v2',
+    external_location = 's3://openstreetmap-raster-tile-aggregated-logs/fastly_minimised_logs/v3',
     partitioned_by = ARRAY['year', 'month', 'day', 'hour']
 )
 AS
@@ -144,7 +144,7 @@ SELECT
     month,
     day,
     hour
-FROM logs.fastly_raster_success_logs_v2
+FROM logs.fastly_raster_success_logs_v3
 GROUP BY
     z,
     version,
@@ -172,9 +172,9 @@ WITH NO DATA;
 ```
 
 ```sql
-CREATE TABLE logs.fastly_raster_location_logs_v1
+CREATE TABLE logs.fastly_raster_location_logs_v3
 WITH (
-    external_location = 's3://openstreetmap-raster-tile-aggregated-logs/fastly_location_logs/v2',
+    external_location = 's3://openstreetmap-raster-tile-aggregated-logs/fastly_location_logs/v3',
     partitioned_by = ARRAY['year', 'month', 'day', 'hour']
 )
 AS
@@ -191,7 +191,7 @@ SELECT
     month,
     day,
     hour
-FROM logs.fastly_raster_success_logs_v2
+FROM logs.fastly_raster_success_logs_v3
 GROUP BY
     z,
     x,
