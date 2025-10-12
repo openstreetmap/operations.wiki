@@ -111,7 +111,7 @@ WITH NO DATA;
 ```
 
 ```sql
-CREATE TABLE logs.fastly_minimised_logs_v2
+CREATE TABLE logs.fastly_raster_minimised_logs_v1
 WITH (
     external_location = 's3://openstreetmap-raster-tile-aggregated-logs/fastly_minimised_logs/v2',
     partitioned_by = ARRAY['year', 'month', 'day', 'hour']
@@ -172,7 +172,7 @@ WITH NO DATA;
 ```
 
 ```sql
-CREATE TABLE logs.fastly_location_logs_v2
+CREATE TABLE logs.fastly_raster_location_logs_v1
 WITH (
     external_location = 's3://openstreetmap-raster-tile-aggregated-logs/fastly_location_logs/v2',
     partitioned_by = ARRAY['year', 'month', 'day', 'hour']
