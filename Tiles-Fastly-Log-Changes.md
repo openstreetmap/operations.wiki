@@ -10,7 +10,7 @@ Some logging changes might be backwards-incompatible. This is how to transition 
 ## Create a new Athena table
 1. Create a new table
 ```sql
-CREATE EXTERNAL TABLE fastly_raster_logs_v19 (
+CREATE EXTERNAL TABLE fastly_raster_logs_v20 (
   `time` string, 
   `ip` string, 
   `request` string, 
@@ -32,7 +32,8 @@ CREATE EXTERNAL TABLE fastly_raster_logs_v19 (
   `duration` int, 
   `cachehit` string, 
   `tls` string, 
-  `render` string)
+  `render` string,
+  `sigsci` string)
 PARTITIONED BY ( 
   `year` int, 
   `month` int, 
@@ -49,7 +50,7 @@ STORED AS INPUTFORMAT
 OUTPUTFORMAT 
   'org.apache.hadoop.hive.ql.io.HiveIgnoreKeyTextOutputFormat'
 LOCATION
-  's3://openstreetmap-fastly-raster-logs/tile/v19'
+  's3://openstreetmap-fastly-raster-logs/tile/v20'
 TBLPROPERTIES (
   'has_encrypted_data'='false', 
   'projection.day.digits'='2', 
