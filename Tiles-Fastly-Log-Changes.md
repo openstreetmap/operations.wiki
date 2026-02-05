@@ -33,7 +33,8 @@ CREATE EXTERNAL TABLE fastly_raster_logs_v20 (
   `cachehit` string, 
   `tls` string, 
   `render` string,
-  `sigsci` string)
+  `sigsci` string,
+  `ja4` string)
 PARTITIONED BY ( 
   `year` int, 
   `month` int, 
