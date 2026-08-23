@@ -1,6 +1,7 @@
 ## Reloading the database for spirit updates
 
-1. Remove a server from the active backends in the Fastly management console
+1. Comment out the vector backend from opentofu-fastly
+2. Push a commit and deploy the new config
 2. Update chef for the server role to set the `[:vectortile][:replication][:enabled]` and `[:vectortile][:replication][:tileupdate]` attributes to `false`, as well as updating the version of spirit and/or themepark.
 3. SSH into the server and
     1. Start a `screen` session to protect against disconnections
